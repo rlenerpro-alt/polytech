@@ -289,10 +289,12 @@ input.txt{font-family:var(--mono);font-size:.95rem;background:var(--surface);col
 <body>
 <header class="hero wrap">
   <h1>Économie : gérer la rareté</h1>
-  <p class="sub">Besoins illimités, ressources limitées : tout le cours part de là. Les écoles de pensée, les acteurs, la valeur ajoutée, le PIB, puis les ménages, l'entreprise, l'investissement et l'État se manipulent ici avec des curseurs et des tableaux qui se recalculent. Les dossiers d'annexes étudiés en cours ont leur propre onglet.</p>
+  <p class="sub">Besoins illimités, ressources limitées : tout le cours part de là. Les écoles de pensée, les acteurs, la valeur ajoutée, le PIB, puis les ménages, l'entreprise, l'investissement, l'État, les marchés et la monnaie se manipulent ici avec des curseurs et des tableaux qui se recalculent. Les dossiers d'annexes étudiés en cours ont leur propre onglet.</p>
   <div class="chrono" aria-label="Chronologie du cours">
     <button type="button" data-goto="concepts#chap1"><span class="k">Chapitre 1 · blocs 1 à 10</span><b>Les fondements</b><span class="k">Rareté, pensée économique, acteurs, PIB et croissance</span></button>
     <button type="button" data-goto="concepts#chap2"><span class="k">Chapitre 2 · blocs 11 à 17</span><b>Les acteurs en détail</b><span class="k">Ménages, entreprise, investissement, demande, État</span></button>
+    <button type="button" data-goto="concepts#chap3"><span class="k">Chapitre 3 · blocs 18 à 24</span><b>L'État, les marchés, la monnaie</b><span class="k">Budget, structures de marché, création monétaire, BCE</span></button>
+    <button type="button" class="ann" data-goto="annexes"><span class="k">Annexes 2 à 6 · semestre européen</span><b>Inflation, écologie, dette</b><span class="k">Transdev, OAT, spirale de l'endettement</span></button>
     <button type="button" class="ann" data-goto="annexes#annexe-7"><span class="k">Annexe 7 · oral du 16 novembre 2026</span><b>La concurrence</b><span class="k">Ententes, sanctions et limites</span></button>
   </div>
   <div class="stage">
@@ -315,8 +317,8 @@ input.txt{font-family:var(--mono);font-size:.95rem;background:var(--surface);col
 
 <section class="panel active" id="concepts"><div class="wrap">
   <h2>Concepts</h2>
-  <p class="lead">Dix-sept blocs dans l'ordre de ton cours : la rareté et ses conséquences, les grandes écoles de pensée, les acteurs, la valeur ajoutée, le PIB et la croissance ; puis, à partir du bloc 11, les ménages, l'entreprise, l'investissement, le PIB par la demande et l'État. L'outil interactif est toujours visible sous le 🎯 Pourquoi ; l'analogie, la version ingénieur et les questions restent repliées.</p>
-  <div class="progress-line"><span id="seenCount">0 / 17 concepts revus</span><div class="bar"><i id="seenBar"></i></div></div>
+  <p class="lead">Vingt-quatre blocs dans l'ordre de ton cours : la rareté, les écoles de pensée, les acteurs, la valeur ajoutée, le PIB et la croissance (blocs 1 à 10) ; les ménages, l'entreprise, l'investissement, le PIB par la demande et l'État (11 à 17) ; puis l'État en action, les structures de marché, la monnaie, sa création et la politique de la BCE (18 à 24). L'outil interactif est toujours visible sous le 🎯 Pourquoi ; l'analogie, la version ingénieur et les questions restent repliées.</p>
+  <div class="progress-line"><span id="seenCount">0 / 24 concepts revus</span><div class="bar"><i id="seenBar"></i></div></div>
 
 <div class="chap" id="chap1"><span class="k">Chapitre 1</span><h3>Les fondements : rareté, pensée économique, PIB et croissance</h3><p>Blocs 1 à 10 : pourquoi l'économie existe, comment les écoles de pensée y répondent, et comment on mesure la richesse produite.</p></div>
 
@@ -925,7 +927,7 @@ CF_t : flux de trésorerie de l'année t ; I0 : investissement initial
   <div class="wg" data-w="contrib">
     <h4>🔬 Fais croître chaque composante, regarde sa contribution</h4>
     <p class="hint">Poids dans le PIB en ordre de grandeur pour la France : consommation des ménages 53 %, des administrations 24 %, FBCF 24 %, exportations 33 %, importations 34,5 %. La contribution d'une composante est son poids multiplié par sa croissance. Les importations comptent en négatif.</p>
-    <div class="presets"><button class="btn" type="button" data-pre="matelas">Consommation seule</button><button class="btn" type="button" data-pre="turbo">Turbo de l'investissement</button><button class="btn" type="button" data-pre="fuite">Relance qui fuit en importations</button><button class="btn" type="button" data-pre="rec">Récession (illustratif)</button></div>
+    <div class="presets"><button class="btn" type="button" data-pre="matelas">Consommation seule</button><button class="btn" type="button" data-pre="turbo">Turbo de l'investissement</button><button class="btn" type="button" data-pre="fuite">Relance qui fuit en importations</button><button class="btn" type="button" data-pre="rec">Récession (illustratif)</button><button class="btn" type="button" data-pre="ins25">France 2025 (Insee)</button></div>
     <div class="controls">
       <div class="ctl"><label>Consommation des ménages <span data-o="gC"></span></label><input type="range" data-k="gC" min="-5" max="8" step="0.1" value="1.5"></div>
       <div class="ctl"><label>Consommation des APU <span data-o="gA"></span></label><input type="range" data-k="gA" min="-3" max="6" step="0.1" value="0"></div>
@@ -955,6 +957,17 @@ revenus :    PIB = rémunération des salariés + excédent brut d'exploitation 
     <div class="fblock">contribution = poids dans le PIB × taux de croissance de la composante
 croissance du PIB = somme des contributions
 exemple : consommation 53 % du PIB qui croît de 1,5 %  →  0,53 × 1,5 ≈ 0,8 point</div>
+    <p>Le tableau de la p. 15 (Insee Première n° 2105, mai 2026) donne les contributions réelles de 2025 :</p>
+    <div class="ttwrap"><table class="gtable"><thead><tr><th>2025</th><th class="num">croissance en volume</th><th class="num">contribution (points)</th></tr></thead><tbody>
+      <tr><td>Consommation effective des ménages</td><td class="num">+0,5 %</td><td class="num">+0,4</td></tr>
+      <tr><td>Consommation collective des APU</td><td class="num">−0,3 %</td><td class="num">0,0</td></tr>
+      <tr><td>Formation brute de capital fixe</td><td class="num">+0,5 %</td><td class="num">+0,1</td></tr>
+      <tr><td>Variation de stocks</td><td class="num"></td><td class="num">+0,5</td></tr>
+      <tr><td>Exportations</td><td class="num">+2,3 %</td><td class="num">+0,8</td></tr>
+      <tr><td>Importations (se retranchent)</td><td class="num">+2,8 %</td><td class="num">−1,0</td></tr>
+      <tr class="tot"><td>PIB</td><td class="num">+0,8 %</td><td class="num">+0,8</td></tr>
+    </tbody></table></div>
+    <p>En 2025, la consommation n'apporte que 0,4 point, l'investissement presque rien ; ce sont les stocks et le commerce extérieur (net : +0,8 − 1,0) qui font l'essentiel du mouvement. Le préréglage « France 2025 » de l'outil reproduit à peu près ce résultat avec les poids moyens de l'outil.</p>
     <p>C'est le sens de ta phrase : avec une croissance habituelle de 1 à 1,5 %, la consommation n'apporte que 0,5 à 0,8 point. Ce n'est pas une loi, mais un ordre de grandeur : une consommation qui croîtrait de 4 % apporterait 2 points. L'investissement, deux fois plus petit, varie beaucoup plus fortement dans les deux sens : c'est lui qui fait passer la croissance au-dessus de 1 %, ou sous zéro.</p>
   </div></details>
   <details class="fold"><summary>✅ Questions de vérification</summary><div class="body">
@@ -1059,6 +1072,326 @@ surcoût annuel d'une émission ≈ montant emprunté × spread
   </div></details>
   <label class="seen"><input type="checkbox"> Concept revu</label>
 </article>
+
+<div class="chap" id="chap3"><span class="k">Chapitre 3</span><h3>L'État en action, les marchés et la monnaie</h3><p>Blocs 18 à 24, pages 15 à 26 du polycopié : ce que fait l'État et comment il se finance, comment les marchés sont structurés, puis la monnaie, sa création et la politique de la BCE.</p></div>
+
+<!-- 18 ETAT PRODUCTEUR ET FONCTIONS -->
+<article class="concept" data-id="c18">
+  <h3><span class="n">18</span>L'État producteur et ses trois fonctions</h3>
+  <div class="why prose"><span class="part-t">🎯 Pourquoi</span><p>Le bloc 16 a montré l'État actionnaire. Ici, on regarde ce qu'il fait de son argent et pourquoi. Une même mesure (une baisse d'impôt, une ligne de TGV, une allocation) ne répond pas au même objectif selon qu'elle cherche à produire, à corriger les inégalités ou à amortir une crise. Savoir ranger une mesure dans la bonne fonction, et dire si elle agit à court ou à long terme, est la base de toute copie sur l'État.</p></div>
+  <div class="wg" data-w="classify" data-set="fonctions">
+    <h4>🔬 Range chaque mesure dans sa fonction, puis corrige</h4>
+    <p class="hint">Quatre cases : les trois fonctions du cours (affectation, redistribution, stabilisation de la conjoncture), et les politiques structurelles, qui changent l'économie en profondeur sur le long terme. Une mesure peut toucher plusieurs fonctions ; choisis son objectif principal.</p>
+    <div data-o="tab" class="ttwrap"></div>
+    <div class="row" style="margin-top:12px"><button class="btn primary" type="button" data-act="chk">Corriger</button><button class="btn" type="button" data-act="raz">Effacer</button><span data-o="score"></span></div>
+  </div>
+  <details class="fold"><summary>🧒 L'analogie</summary><div class="body prose">
+    <p>Les parents d'une grande famille ont trois rôles. Ils achètent ce que personne n'achèterait seul : la voiture familiale, le chauffage de la maison. Ils rééquilibrent : l'aîné qui gagne un peu d'argent contribue plus, le petit dernier reçoit plus. Et quand un coup dur arrive (une perte d'emploi), ils puisent dans l'épargne pour que la vie continue à peu près normalement. Changer de maison ou financer les études des enfants, en revanche, c'est un choix de long terme : c'est le structurel.</p>
+  </div></details>
+  <details class="fold"><summary>🎓 Version ingénieur</summary><div class="body prose">
+    <p><b>L'activité de production de l'État</b> s'est construite par vagues (polycopié p. 15).</p>
+    <div class="def"><b>Secteur public industriel et commercial</b>Ensemble des entreprises que l'État contrôle et qui vendent leur production sur un marché (énergie, transport, armement, banque, assurance).</div>
+    <div class="fblock">vagues de croissance : 1re Guerre mondiale, crise de 1929, 2de Guerre mondiale (1944-1946), 1982-1983
+secteurs : armement, énergie, transports, assurance, crédit
+mobiles : sanction (Renault, 1945), indépendance énergétique (EDF-GDF, 1946),
+          meilleur financement de l'économie (banques), industries plus compétitives (1982)</div>
+    <p>Le service public obéit à des principes, et poursuit trois missions.</p>
+    <div class="def"><b>Missions du secteur public</b>Contribuer aux équilibres globaux (emploi, prix, commerce extérieur), stimuler l'activité économique, faire progresser le niveau social national.</div>
+    <div class="def"><b>Principes du service public</b>Satisfaction du public, égalité de traitement des usagers, obligation de répondre à toute la demande. Le droit administratif ajoute la continuité du service (les « lois de Rolland » : continuité, égalité, adaptabilité).</div>
+    <div class="def"><b>Nationalisation et privatisation</b>La nationalisation transfère une entreprise privée à l'État, la privatisation fait l'inverse. Grandes vagues de nationalisations : 1936-1945 et 1982 ; de privatisations : 1986-1988, 1993-1997, puis ouvertures de capital après 1997. Les seuils de contrôle sont au bloc 16.</div>
+    <p>Les <b>fonctions de l'État</b> (p. 16) reprennent la typologie de Musgrave vue au bloc 16.</p>
+    <div class="def"><b>Fonctions de l'État</b>Affectation des ressources par l'impôt et le budget (financer routes, écoles, défense) ; redistribution (corriger la répartition des revenus) ; stabilisation de la conjoncture (lisser les crises).</div>
+    <p>La redistribution passe par deux outils.</p>
+    <div class="def"><b>Fiscalité redistributive</b>Répartition de la charge fiscale selon la capacité à payer : un impôt progressif, comme l'impôt sur le revenu, prélève une part plus grande des hauts revenus.</div>
+    <div class="def"><b>Transferts sociaux</b>Sommes versées sans contrepartie directe aux ménages : allocations familiales, RSA, aides au logement, allocations chômage, retraites.</div>
+    <p>La stabilisation oppose deux horizons, que le polycopié te laisse compléter.</p>
+    <div class="def"><b>Politique conjoncturelle</b>Action de court terme sur la demande pour corriger un déséquilibre passager : relance (hausse des dépenses, baisse d'impôts, baisse des taux) en récession, rigueur en surchauffe ou en cas de déficit excessif. Outils : budget et monnaie.</div>
+    <div class="def"><b>Politique structurelle</b>Action de long terme qui modifie le fonctionnement de l'économie : retraites, marché du travail, formation, recherche, concurrence, fiscalité. Ses effets mettent des années à apparaître.</div>
+  </div></details>
+  <details class="fold"><summary>✅ Questions de vérification</summary><div class="body">
+    <div class="q"><p>Une baisse de la TVA peut être conjoncturelle ou structurelle. Qu'est-ce qui fait la différence ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">L'intention et la durée. Temporaire et décidée pour soutenir la demande pendant une récession, c'est de la stabilisation conjoncturelle. Permanente et décidée pour changer le partage entre impôts sur la consommation et sur le revenu, ou rendre un secteur plus compétitif, c'est structurel. La mesure seule ne suffit pas à la classer : il faut son objectif.</div></details></div>
+    <div class="q"><p>Pourquoi un service public peut-il être obligé de « répondre à toute la demande », alors qu'une entreprise privée choisit ses clients ? Qu'est-ce que cela coûte ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Parce que son but est l'égalité d'accès, pas le profit : La Poste dessert un village isolé au même tarif qu'une grande ville. Le coût, c'est que certaines dessertes sont structurellement déficitaires ; elles sont financées par les clients rentables (péréquation) ou par l'impôt. Une entreprise privée abandonnerait ces clients.</div></details></div>
+    <div class="q"><p>Les vagues de nationalisation suivent des guerres et des crises. Quel lien vois-tu avec l'histoire des écoles de pensée du bloc 4 ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Les crises discréditent l'idée que le marché se régule seul : après 1929 et 1945, la pensée keynésienne justifie un État qui investit et contrôle les secteurs clés. Les vagues de privatisation de 1986 et 1993 suivent au contraire le retour des idées libérales après la stagflation des années 1970. Les choix de propriété publique suivent les idées dominantes.</div></details></div>
+  </div></details>
+  <label class="seen"><input type="checkbox"> Concept revu</label>
+</article>
+
+<!-- 19 LOI DE FINANCES ET COMPTES PUBLICS -->
+<article class="concept" data-id="c19">
+  <h3><span class="n">19</span>La loi de finances et les comptes publics en chiffres</h3>
+  <div class="why prose"><span class="part-t">🎯 Pourquoi</span><p>Le budget de l'État se vote, s'exécute puis se contrôle, sur trois années. Et derrière les chiffres, quelques ordres de grandeur suffisent pour raisonner : ce que rapporte la TVA, ce que coûtent les fonctionnaires, ce que pèse la charge de la dette. Les tableaux des pages 15 à 21 de ton polycopié sont rassemblés ici et deviennent manipulables.</p></div>
+  <div class="wg" data-w="lf">
+    <h4>🔬 Le calendrier, puis ton budget 2025</h4>
+    <p class="hint">Touche une étape du calendrier. En dessous, les montants exécutés en 2025 (en milliards d'euros, source : ministère des Comptes publics, juin 2026). Fais varier les principales lignes pour voir comment bouge le solde général, exécuté à −124,2 Md€.</p>
+    <div class="chips" data-o="steps"></div>
+    <div class="card2" data-o="step"></div>
+    <div class="presets" style="margin-top:16px"><button class="btn" type="button" data-pre="exe">Exécution 2025</button><button class="btn" type="button" data-pre="tva">TVA +10 %</button><button class="btn" type="button" data-pre="gel">Gel des salaires et des interventions</button><button class="btn" type="button" data-pre="taux">Charge de la dette +30 %</button></div>
+    <div class="controls">
+      <div class="ctl"><label>Impôt sur le revenu (94,9) <span data-o="ir"></span></label><input type="range" data-k="ir" min="-20" max="20" step="1" value="0"></div>
+      <div class="ctl"><label>TVA nette pour l'État (98,1) <span data-o="tva"></span></label><input type="range" data-k="tva" min="-20" max="20" step="1" value="0"></div>
+      <div class="ctl"><label>Impôt sur les sociétés (59,9) <span data-o="is"></span></label><input type="range" data-k="is" min="-20" max="20" step="1" value="0"></div>
+      <div class="ctl"><label>Dépenses de personnel (156,2) <span data-o="pers"></span></label><input type="range" data-k="pers" min="-20" max="20" step="1" value="0"></div>
+      <div class="ctl"><label>Dépenses d'intervention (139,0) <span data-o="inter"></span></label><input type="range" data-k="inter" min="-20" max="20" step="1" value="0"></div>
+      <div class="ctl"><label>Charge de la dette (51,6) <span data-o="dette"></span></label><input type="range" data-k="dette" min="-20" max="50" step="1" value="0"></div>
+    </div>
+    <canvas class="cv" data-c="cv" style="height:190px"></canvas>
+    <div class="readout"><span>Recettes : <b data-o="rec"></b></span><span>Dépenses : <b data-o="dep"></b></span><span>Solde général : <b data-o="sol"></b></span></div>
+    <div class="readout" data-o="verdict"></div>
+  </div>
+  <details class="fold"><summary>🧒 L'analogie</summary><div class="body prose">
+    <p>Un club de sport vote en assemblée son budget de l'année à venir. En cours de saison, si la chaudière lâche, il revote un budget corrigé. Et l'année suivante, le trésorier présente les comptes réels, que l'assemblée approuve ou conteste. Prévoir, ajuster, contrôler : c'est le cycle de la loi de finances, à l'échelle de 500 milliards d'euros.</p>
+  </div></details>
+  <details class="fold"><summary>🎓 Version ingénieur</summary><div class="body prose">
+    <div class="def"><b>Loi de finances</b>Loi qui prévoit et autorise, pour une année civile, l'ensemble des recettes et des dépenses de l'État. On distingue la loi de finances initiale (LFI), votée avant le 1er janvier, les lois de finances rectificatives (LFR) en cours d'année, et la loi d'approbation des comptes (ancienne loi de règlement), qui constate l'exécution réelle.</div>
+    <p>Pour chaque budget, le Gouvernement et le Parlement tranchent trois questions (p. 16) : quel système de finances publiques, libéral ou interventionniste ; quel niveau d'impôt ; et, en cas de déficit, comment le financer.</p>
+    <div class="def"><b>Recettes fiscales</b>Impôts et taxes : TVA et contributions indirectes, impôts directs (impôt sur le revenu, impôt sur les sociétés), droits d'importation et accises sur l'énergie (ex-TIPP, puis TICPE), droits d'enregistrement, timbres, droits sur les tabacs.</div>
+    <div class="def"><b>Recettes non fiscales</b>Bénéfices des entreprises publiques (dividendes), produits du domaine de l'État (loyers, redevances), intérêts des prêts et avances consentis par l'État.</div>
+    <div class="fblock">budget de l'État 2025 exécuté (Md€)
+recettes fiscales nettes 356,4 : TVA 98,1 · IR 94,9 · IS 59,9 · accises énergie 16,3 · autres 87,2
+recettes non fiscales 24,0 ;  recettes totales du budget général 387,7
+dépenses du budget général 441,2 : personnel 156,2 · intervention 139,0 · fonctionnement 70,1
+                                  charge de la dette 51,6 · investissement 22,2
+prélèvements sur recettes 69,0 (collectivités 46,1 · Union européenne 23,0)
+dépenses totales 510,2  →  solde général −124,2 (−155,9 en 2024 ; −134,6 prévu en LFI 2026)</div>
+    <p>L'État n'est qu'une partie des <b>administrations publiques</b>.</p>
+    <div class="def"><b>Administrations publiques (APU)</b>L'État et les organismes divers d'administration centrale, les administrations publiques locales (communes, départements, régions) et les administrations de sécurité sociale. C'est sur leur ensemble que se calculent le déficit et la dette au sens de Maastricht.</div>
+    <div class="fblock">APU 2025 (Insee, mai 2026) : dépenses 1 714,2 Md€ = 57,3 % du PIB ; recettes 1 561,7 Md€
+besoin de financement : −152,5 Md€, soit 152,5 / 2 991,1 ≈ 5,1 % du PIB
+dont État −128,1 · organismes centraux −2,2 · collectivités −15,6 · sécurité sociale −6,7</div>
+    <div class="def"><b>Besoin de financement</b>Solde négatif des administrations publiques au sens de la comptabilité nationale : c'est le « déficit public » comparé au seuil européen de 3 % du PIB.</div>
+    <p>Le texte de la p. 17 en tire la conséquence : le déficit peut être utile (soutenir la croissance, atteindre d'autres équilibres jugés prioritaires comme l'emploi), mais un déficit durable oblige à accepter l'emprunt, donc la dette du bloc 17.</p>
+    <div class="trap"><b>Deux soldes à ne pas confondre</b>Le solde général du budget de l'État (−124,2 Md€ en 2025) n'est pas le déficit public (−152,5 Md€). Le premier ne couvre que l'État, en comptabilité budgétaire ; le second couvre toutes les administrations, en comptabilité nationale. C'est le second qui est comparé aux 3 %.</div>
+    <p>La structure de la dépense publique est dominée par la protection sociale (plus de 40 % en 2024 d'après le graphique de la p. 19), devant la santé, les services publics généraux et l'enseignement. Les dépenses ont dépassé les recettes presque chaque année depuis 1975 (graphique p. 18).</p>
+  </div></details>
+  <details class="fold"><summary>✅ Questions de vérification</summary><div class="body">
+    <div class="q"><p>Dans l'outil, augmente la charge de la dette de 30 %. Pourquoi cette ligne est-elle la plus difficile à réduire par une décision politique ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Elle ne dépend pas d'un choix de l'année : ce sont les intérêts dus sur les emprunts passés, au taux fixé à leur émission, et sur les nouveaux emprunts, au taux du marché. L'État peut geler des salaires ou des aides, pas ses intérêts sans faire défaut. Plus elle grossit, plus elle réduit la part du budget réellement pilotable.</div></details></div>
+    <div class="q"><p>La TVA rapporte plus à l'État que l'impôt sur le revenu. Qu'est-ce que cela dit de la répartition de la charge fiscale ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">La TVA frappe la consommation au même taux pour tous ; or les ménages modestes consomment une plus grande part de leur revenu. Rapportée au revenu, elle pèse donc relativement plus sur eux : elle n'est pas redistributive. L'impôt sur le revenu, progressif, l'est. Le poids relatif des deux dit à quel point le système fiscal redistribue.</div></details></div>
+    <div class="q"><p>Le seuil européen est de 3 % du PIB. Pourquoi rapporter le déficit au PIB plutôt que de regarder un montant en euros ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Parce que la capacité à porter une dette dépend de la richesse produite, qui génère les impôts. 150 Md€ de déficit n'ont pas le même sens pour un PIB de 3 000 Md€ que pour un PIB de 500 Md€. Le ratio permet aussi de comparer les pays et les époques, et il baisse quand le PIB croît, même à déficit inchangé en euros.</div></details></div>
+  </div></details>
+  <label class="seen"><input type="checkbox"> Concept revu</label>
+</article>
+
+<!-- 20 STRUCTURES DE MARCHE -->
+<article class="concept" data-id="c20">
+  <h3><span class="n">20</span>Les marchés et leur structure</h3>
+  <div class="why prose"><span class="part-t">🎯 Pourquoi</span><p>Le bloc 2 supposait des marchés concurrentiels. Dans la réalité, il y a parfois un seul vendeur, ou trois, ou un seul acheteur. Le nombre d'offreurs et de demandeurs change tout : qui fixe le prix, à quel niveau, et ce que l'État doit surveiller. C'est aussi le socle théorique de ton annexe 7 sur les ententes.</p></div>
+  <div class="wg" data-w="marche">
+    <h4>🔬 Choisis le nombre de vendeurs et d'acheteurs, puis casse une hypothèse</h4>
+    <p class="hint">Le tableau croisé est celui de la p. 24. En dessous, les cinq hypothèses de la concurrence pure et parfaite : décoche-en une pour voir ce qui se passe quand elle n'est plus vraie.</p>
+    <div class="controls">
+      <div class="ctl"><label>Vendeurs (offre)</label><select data-k="o"><option value="1">un seul</option><option value="2">un petit nombre</option><option value="3" selected>une multitude</option></select></div>
+      <div class="ctl"><label>Acheteurs (demande)</label><select data-k="d"><option value="1">un seul</option><option value="2">un petit nombre</option><option value="3" selected>une multitude</option></select></div>
+    </div>
+    <div class="ttwrap" data-o="tab"></div>
+    <div class="card2" data-o="card"></div>
+    <h4 style="margin-top:18px">Les cinq hypothèses</h4>
+    <div class="controls" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+      <label class="chk"><input type="checkbox" data-k="h1" checked> Atomicité des agents</label>
+      <label class="chk"><input type="checkbox" data-k="h2" checked> Homogénéité du produit</label>
+      <label class="chk"><input type="checkbox" data-k="h3" checked> Libre entrée et sortie</label>
+      <label class="chk"><input type="checkbox" data-k="h4" checked> Transparence de l'information</label>
+      <label class="chk"><input type="checkbox" data-k="h5" checked> Fluidité de l'offre et de la demande</label>
+    </div>
+    <div class="card2" data-o="hyp"></div>
+  </div>
+  <details class="fold"><summary>🧒 L'analogie</summary><div class="body prose">
+    <p>Au marché du dimanche, vingt maraîchers vendent les mêmes tomates, côte à côte, prix affichés : si l'un vend plus cher, tu vas au stand voisin. Personne ne choisit le prix, il s'impose à tous. Maintenant imagine un seul boulanger dans un village isolé : il peut augmenter sa baguette de dix centimes, tu l'achèteras quand même. Et si les trois boulangers d'une ville se mettent d'accord en secret, ils se comportent comme un seul.</p>
+  </div></details>
+  <details class="fold"><summary>🎓 Version ingénieur</summary><div class="body prose">
+    <p>Sur un marché, le prix d'équilibre égalise l'offre et la demande (p. 24). Le cas de référence est la <b>concurrence pure et parfaite</b>.</p>
+    <div class="def"><b>Concurrence pure et parfaite (CPP)</b>Marché qui respecte cinq hypothèses. Pureté : atomicité (vendeurs et acheteurs si nombreux qu'aucun n'influence le prix), homogénéité du produit, libre entrée et sortie. Perfection : transparence de l'information, fluidité (mobilité) de l'offre et de la demande.</div>
+    <div class="def"><b>Preneur de prix (price taker)</b>Agent trop petit pour influencer le prix : il le subit et ne choisit que la quantité. Toutes les entreprises le sont en CPP.</div>
+    <p>Tes notes disent que la CPP donne le meilleur rapport qualité-prix : c'est l'<b>optimum de Pareto</b>.</p>
+    <div class="def"><b>Optimum de Pareto</b>Situation où l'on ne peut plus améliorer la satisfaction d'un agent sans détériorer celle d'un autre. L'équilibre de CPP en est un : aucun échange mutuellement avantageux n'est laissé de côté. Ce n'est pas un critère de justice : une répartition très inégale peut être un optimum de Pareto.</div>
+    <div class="def"><b>Monopole</b>Un seul vendeur face à une multitude d'acheteurs. Il choisit sa quantité, donc son prix ; sa seule contrainte est la demande, qui baisse quand le prix monte. Son pouvoir est d'autant plus fort que les substituts sont éloignés et que les barrières à l'entrée (réglementaires, techniques, financières) sont hautes.</div>
+    <div class="def"><b>Monopsone</b>Un seul acheteur face à une multitude de vendeurs : c'est lui qui impose le prix (une grande centrale d'achat face aux producteurs, un employeur unique dans une ville).</div>
+    <div class="def"><b>Oligopole</b>Quelques vendeurs face à une multitude d'acheteurs (deux : duopole). Chacun tient compte des réactions des autres. Deux situations : la rivalité, jusqu'à la guerre des prix, ou l'entente, tacite ou explicite (cartel), qui fixe en général les quantités pour faire monter les prix. Les ententes sont interdites.</div>
+    <div class="def"><b>Concurrence monopolistique</b>De nombreux vendeurs, mais des produits différenciés, réellement ou en apparence (qualité, marque, emplacement, réputation). Chacun profite d'un petit monopole fragile sur sa différence ; les substituts le maintiennent en concurrence.</div>
+    <div class="def"><b>Politique de concurrence de l'Union européenne</b>Menée par la Commission européenne, sur quatre piliers : antitrust (ententes et abus de position dominante), contrôle des fusions et acquisitions, libéralisation des secteurs autrefois en monopole (télécoms, énergie, rail), contrôle des aides d'État qui fausseraient la concurrence.</div>
+    <p>Ce qui arrête un monopole, d'après tes notes : ses limites techniques, et l'apparition d'alternatives ou de substituts. Le cas Payot de l'annexe 7 en est l'illustration inverse : un distributeur protégé de toute alternative.</p>
+  </div></details>
+  <details class="fold"><summary>✅ Questions de vérification</summary><div class="body">
+    <div class="q"><p>La CPP est souvent qualifiée d'utopique. Si aucun marché réel ne la respecte, à quoi sert-elle ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">C'est un étalon, comme le gaz parfait en physique : on mesure les marchés réels par leur écart à ce modèle, et cet écart dit où le prix est trop haut ou la quantité trop faible. C'est aussi ce qui justifie l'action des autorités de la concurrence : elles cherchent à rapprocher le marché des hypothèses (transparence, libre entrée), pas à atteindre la perfection.</div></details></div>
+    <div class="q"><p>Pourquoi une entreprise dépense-t-elle en publicité pour un produit qui ne diffère presque pas de celui des concurrents ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Pour casser l'homogénéité du produit, au moins dans l'esprit du client. Si le produit paraît unique, la demande devient moins sensible au prix et l'entreprise retrouve un petit pouvoir de monopole : c'est la concurrence monopolistique. La différenciation peut être réelle ou illusoire, l'effet sur le prix est le même.</div></details></div>
+    <div class="q"><p>Une fusion entre deux concurrents peut faire baisser les coûts. Pourquoi la Commission peut-elle quand même l'interdire ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Parce qu'elle réduit le nombre de vendeurs : le marché glisse vers l'oligopole ou le monopole, et rien ne garantit que les économies de coûts seront répercutées sur les prix. La Commission compare le gain d'efficacité et la perte de concurrence ; elle autorise souvent sous conditions, en imposant de revendre des activités.</div></details></div>
+  </div></details>
+  <label class="seen"><input type="checkbox"> Concept revu</label>
+</article>
+
+<!-- 21 MONNAIE : FONCTIONS ET FORMES -->
+<article class="concept" data-id="c21">
+  <h3><span class="n">21</span>La monnaie : fonctions, formes et agrégats</h3>
+  <div class="why prose"><span class="part-t">🎯 Pourquoi</span><p>Sans monnaie, il faudrait trouver quelqu'un qui veut exactement ce que tu proposes et qui propose exactement ce que tu veux. La monnaie supprime cette double coïncidence. Mais presque tout l'argent qui circule n'existe que sous forme d'écritures sur des comptes : comprendre ses formes est le préalable pour comprendre comment les banques la créent.</p></div>
+  <div class="wg" data-w="formes">
+    <h4>🔬 Les formes de la monnaie, et dans quel agrégat range-t-on chaque placement</h4>
+    <p class="hint">En haut, les parts données dans ton cours (ordres de grandeur ; la barre n'est pas à l'échelle pour les petites parts). Touche une forme pour sa définition. En bas, choisis un avoir : l'outil indique s'il fait partie de M1, M2 ou M3, les agrégats monétaires de la zone euro.</p>
+    <div class="vbar" data-o="bar"></div>
+    <div class="card2" data-o="card"></div>
+    <div class="chips" style="margin-top:16px" data-o="chips"></div>
+    <div class="card2" data-o="agr"></div>
+  </div>
+  <details class="fold"><summary>🧒 L'analogie</summary><div class="body prose">
+    <p>Un ticket de cantine : il sert à payer le repas (intermédiaire des échanges), le menu est affiché « en tickets » (unité de compte), et tu peux en garder pour la semaine prochaine (réserve de valeur). Il ne vaut quelque chose que parce que la cantine s'engage à l'accepter. Un billet de 20 € ne vaut pas plus que son papier, sauf par la confiance de tous ceux qui l'acceptent.</p>
+  </div></details>
+  <details class="fold"><summary>🎓 Version ingénieur</summary><div class="body prose">
+    <div class="def"><b>Fonctions de la monnaie</b>Intermédiaire des échanges (elle supprime le troc), unité de compte (elle permet d'exprimer et de comparer toutes les valeurs), réserve de valeur (elle permet d'épargner, de reporter un achat).</div>
+    <p>La monnaie a un prix, qui se mesure de deux façons.</p>
+    <div class="def"><b>Prix de la monnaie</b>À l'intérieur de la zone monétaire, le taux d'intérêt : le prix à payer pour disposer de monnaie maintenant. À l'extérieur, le taux de change : le prix d'une monnaie exprimé dans une autre.</div>
+    <div class="def"><b>Zone monétaire</b>Territoire où circule une même monnaie, en général celui d'un État, car battre monnaie est un attribut de souveraineté. La zone euro est l'exception : vingt et un pays, depuis l'entrée de la Bulgarie en 2026, ont mis leur monnaie en commun.</div>
+    <div class="def"><b>Monnaie divisionnaire</b>Les pièces. En euros, chaque pays frappe les siennes (face nationale). Moins de 1 % de la masse monétaire.</div>
+    <div class="def"><b>Monnaie fiduciaire</b>Les billets (du latin fiducia, la confiance). Leur valeur repose sur la confiance dans l'émetteur, pas sur le papier.</div>
+    <div class="def"><b>Monnaie scripturale</b>L'argent inscrit sur les comptes bancaires (dépôts à vue). Elle circule par chèques, virements, prélèvements et cartes, qui ne sont pas de la monnaie mais des moyens de la faire circuler. C'est l'immense majorité de la monnaie.</div>
+    <div class="def"><b>Monnaie électronique</b>Valeur monétaire stockée sur un support électronique et acceptée en paiement : porte-monnaie électronique, carte prépayée. L'euro numérique, cité dans tes notes, est un projet de monnaie de banque centrale pour le grand public, encore en préparation par la BCE.</div>
+    <div class="trap"><b>À préciser dans tes notes</b>Tes parts (pièces moins de 1 %, billets environ 5 %, monnaie scripturale environ 94 %) sont des ordres de grandeur donnés en cours. Elles dépendent de l'agrégat choisi : dans la zone euro, billets et pièces pèsent davantage, de l'ordre de 10 % de M3 et de 15 % de M1. L'idée à retenir ne change pas : l'essentiel de la monnaie est scripturale.</div>
+    <div class="def"><b>Agrégats monétaires</b>Mesures emboîtées de la masse monétaire, du plus liquide au moins liquide. M1 : pièces, billets, dépôts à vue. M2 : M1 + dépôts à terme jusqu'à 2 ans et livrets remboursables avec un préavis jusqu'à 3 mois (livret A). M3 : M2 + instruments négociables du marché monétaire (parts d'OPC monétaires, pensions, titres jusqu'à 2 ans).</div>
+    <div class="fblock">M1 ⊂ M2 ⊂ M3      plus on descend, moins la monnaie est immédiatement utilisable</div>
+  </div></details>
+  <details class="fold"><summary>✅ Questions de vérification</summary><div class="body">
+    <div class="q"><p>Une carte bancaire est-elle de la monnaie ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Non. C'est un instrument qui fait circuler la monnaie scripturale d'un compte à un autre, comme le chèque ou le virement. La monnaie, c'est le solde du compte. Perdre sa carte ne fait pas perdre d'argent ; vider son compte, si.</div></details></div>
+    <div class="q"><p>Pendant une forte inflation, quelle fonction de la monnaie est la première atteinte, et pourquoi ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">La réserve de valeur : l'argent gardé perd chaque mois du pouvoir d'achat, donc on cherche à le dépenser vite ou à le placer dans des actifs réels. Si l'inflation devient extrême, l'unité de compte tombe aussi (les prix changent dans la journée), puis l'intermédiaire des échanges, quand les commerçants refusent la monnaie et reviennent au troc ou à une devise étrangère.</div></details></div>
+    <div class="q"><p>Pourquoi des pays ont-ils accepté de renoncer à leur propre monnaie pour l'euro ? Qu'ont-ils perdu ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Gains : plus de coûts de change ni de risque de change entre partenaires, des prix comparables, une monnaie plus crédible. Perte : la possibilité d'ajuster seuls leur taux d'intérêt et leur taux de change en cas de choc propre à leur économie, puisque la politique monétaire est unique pour toute la zone.</div></details></div>
+  </div></details>
+  <label class="seen"><input type="checkbox"> Concept revu</label>
+</article>
+
+<!-- 22 SYSTEME FINANCIER ET CREATION MONETAIRE -->
+<article class="concept" data-id="c22">
+  <h3><span class="n">22</span>Les banques créent la monnaie, et la détruisent</h3>
+  <div class="why prose"><span class="part-t">🎯 Pourquoi</span><p>On imagine souvent qu'une banque prête l'argent de ses déposants. C'est faux : quand elle accorde un crédit, elle crée un dépôt nouveau sur le compte de l'emprunteur, à partir de rien. Et au fil des remboursements, cette monnaie disparaît. Comprendre ce mécanisme, c'est comprendre pourquoi la BCE agit sur les banques et non sur l'imprimerie.</p></div>
+  <div class="wg" data-w="credit">
+    <h4>🔬 Un crédit, mois par mois</h4>
+    <p class="hint">La courbe montre la monnaie créée par ce crédit qui circule encore : le capital restant dû. Chaque mensualité se partage entre les intérêts, qui rémunèrent la banque, et le capital remboursé, qui est détruit. Le préréglage reprend l'exemple de ton cours : environ 250 € par mois, dont 17 € d'intérêts au début.</p>
+    <div class="presets"><button class="btn" type="button" data-pre="cours">Exemple du cours (≈ 250 €/mois)</button><button class="btn" type="button" data-pre="auto">Crédit auto 20 000 €</button><button class="btn" type="button" data-pre="immo">Crédit immobilier 200 000 €</button></div>
+    <div class="controls">
+      <div class="ctl"><label>Montant prêté <span data-o="P"></span></label><input type="range" data-k="P" min="1000" max="300000" step="200" value="6800"></div>
+      <div class="ctl"><label>Taux annuel <span data-o="r"></span></label><input type="range" data-k="r" min="0" max="10" step="0.1" value="3"></div>
+      <div class="ctl"><label>Durée <span data-o="n"></span></label><input type="range" data-k="n" min="6" max="300" step="1" value="28"></div>
+      <div class="ctl"><label>Mois affiché <span data-o="m"></span></label><input type="range" data-k="m" min="1" max="300" step="1" value="1"></div>
+      <div class="ctl"><label>Taux de réserve obligatoire <span data-o="ro"></span></label><input type="range" data-k="ro" min="0" max="10" step="0.5" value="1"></div>
+    </div>
+    <canvas class="cv" data-c="cv" style="height:230px"></canvas>
+    <div class="readout"><span>Mensualité : <b data-o="A"></b></span><span>dont intérêts : <b data-o="ia"></b></span><span>dont capital détruit : <b data-o="ca"></b></span><span>Monnaie encore en circulation : <b data-o="rest"></b></span><span>Total des intérêts : <b data-o="ti"></b></span><span>Réserve à déposer à la banque centrale : <b data-o="res"></b></span></div>
+  </div>
+  <details class="fold"><summary>🧒 L'analogie</summary><div class="body prose">
+    <p>Tu prêtes 50 € à un ami, et au lieu de lui donner un billet, tu écris sur un papier « je dois 50 € au porteur, signé : moi », et tout le monde au lycée accepte ton papier comme paiement parce qu'on te fait confiance. Tu viens de créer de la monnaie. Quand ton ami te rembourse en te rendant ce papier, tu le déchires : la monnaie disparaît. Une banque fait exactement ça, avec une confiance garantie par la loi et par la banque centrale.</p>
+  </div></details>
+  <details class="fold"><summary>🎓 Version ingénieur</summary><div class="body prose">
+    <p>Les <b>acteurs du système financier</b> (p. 25) sont hiérarchisés.</p>
+    <div class="def"><b>Banque centrale européenne (BCE)</b>Banque centrale de la zone euro, à Francfort. Avec les banques centrales nationales, elle forme l'Eurosystème. Elle conduit la politique monétaire et a pour mission principale la stabilité des prix (bloc 23).</div>
+    <div class="def"><b>Banque de France</b>Banque centrale nationale, membre de l'Eurosystème : elle met en œuvre la politique de la BCE en France, fabrique des billets, et, par l'Autorité de contrôle prudentiel et de résolution (ACPR) qui lui est adossée, délivre les agréments et surveille les banques et assurances. Les plus grandes banques sont supervisées directement par la BCE.</div>
+    <div class="def"><b>Banques commerciales</b>Établissements qui reçoivent les dépôts du public et accordent des crédits (Crédit Agricole, BNP Paribas…). Ce sont elles qui créent l'essentiel de la monnaie.</div>
+    <div class="def"><b>Établissements de financement des ventes à crédit</b>Sociétés spécialisées dans le crédit à la consommation, souvent proposé au moment de l'achat (voiture, électroménager).</div>
+    <div class="def"><b>Société d'affacturage</b>Elle rachète les factures qu'une entreprise a émises sur ses clients, avant leur échéance, contre une commission : l'entreprise est payée tout de suite et la société se charge du recouvrement, y compris des clients qui tardent ou ne paient pas.</div>
+    <div class="def"><b>Création monétaire</b>Quand une banque accorde un crédit, elle inscrit la somme sur le compte de l'emprunteur : un dépôt nouveau apparaît, qui n'était chez aucun autre client. « Les crédits font les dépôts ». À chaque remboursement de capital, la monnaie correspondante est détruite.</div>
+    <div class="fblock">exemple du cours : mensualité ≈ 250 €  =  17 € d'intérêts (revenu de la banque)
+                                       + 233 € de capital remboursé (monnaie détruite)
+la masse monétaire augmente si les nouveaux crédits dépassent les remboursements</div>
+    <div class="def"><b>Réserves obligatoires</b>Part des dépôts qu'une banque doit garder sur son compte à la banque centrale, en monnaie de banque centrale. Elle limite la création monétaire : pour prêter, la banque doit pouvoir se procurer ces réserves.</div>
+    <p>Si la banque manque de monnaie de banque centrale (pour ses réserves ou pour les retraits de billets de ses clients), deux voies, d'après tes notes : emprunter à la BCE, prêteur en dernier ressort, contre des titres apportés en garantie (une prise en pension) ; ou emprunter à d'autres banques sur le marché interbancaire, à un taux au jour le jour.</p>
+    <div class="trap"><b>À corriger dans tes notes</b>1) Dans la zone euro, le taux de réserve obligatoire est de 1 % depuis 2012 (le « 1 % à 9 % » vaut pour le monde). 2) Les réserves ne sont pas constituées « en billets » mais en monnaie de banque centrale, sur un compte à la Banque de France. 3) Le « 20 % » de la prise en pension n'est pas un taux d'intérêt : c'est sans doute la décote, la part de la valeur du titre apporté en garantie que la BCE ne prête pas, par prudence. Le taux d'une pension est le taux directeur, de l'ordre de quelques pour cent. Vérifie ces points avec ton cours.</div>
+  </div></details>
+  <details class="fold"><summary>✅ Questions de vérification</summary><div class="body">
+    <div class="q"><p>Si les banques créent de la monnaie à partir de rien, qu'est-ce qui les empêche d'en créer à l'infini ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Trois freins. La demande : il faut des emprunteurs solvables qui veulent emprunter. Le risque : chaque crédit non remboursé est une perte pour la banque, qui doit avoir assez de fonds propres. La banque centrale : chaque crédit oblige à détenir des réserves et à fournir des billets, que la banque doit se procurer au prix fixé par la BCE. Monter ce prix freine le crédit.</div></details></div>
+    <div class="q"><p>Dans l'outil, compare la courbe d'un crédit court et celle d'un crédit immobilier. Que se passe-t-il pour la masse monétaire si tout le monde arrête d'emprunter pendant un an ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Les remboursements continuent et détruisent chaque mois de la monnaie, sans nouveaux crédits pour la remplacer : la masse monétaire diminue. Moins de monnaie en circulation, c'est moins de dépenses possibles : c'est un mécanisme d'entrée en récession, comme au moment des subprimes où le crédit s'est bloqué.</div></details></div>
+    <div class="q"><p>Pourquoi les intérêts payés ne sont-ils pas détruits comme le capital ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Le capital remboursé annule la dette créée au départ : la créance et le dépôt s'éteignent ensemble. Les intérêts, eux, sont un revenu de la banque : ils passent de ton compte à celui de la banque, qui les dépense ensuite en salaires, loyers, dividendes. La monnaie change de main mais continue de circuler.</div></details></div>
+  </div></details>
+  <label class="seen"><input type="checkbox"> Concept revu</label>
+</article>
+
+<!-- 23 POLITIQUE MONETAIRE -->
+<article class="concept" data-id="c23">
+  <h3><span class="n">23</span>La politique monétaire de la BCE</h3>
+  <div class="why prose"><span class="part-t">🎯 Pourquoi</span><p>La BCE ne prête pas aux ménages et ne fixe pas les taux de ton crédit. Pourtant, quand elle relève ses taux, ton crédit immobilier coûte plus cher quelques semaines plus tard. Le lien passe par le marché où les banques s'échangent de la monnaie de banque centrale. La BCE encadre le prix de cette monnaie dans un couloir, et c'est par lui qu'elle agit sur l'inflation.</p></div>
+  <div class="wg" data-w="corridor">
+    <h4>🔬 Le couloir des taux et l'open market</h4>
+    <p class="hint">Les deux lignes horizontales sont les taux fixés par la BCE : le plancher (le taux auquel elle rémunère les dépôts des banques) et le plafond (le taux auquel elle leur prête au jour le jour). Entre les deux, le taux interbancaire au jour le jour dépend de la quantité de liquidités. Pousse les liquidités, puis utilise l'open market pour ramener le taux.</p>
+    <div class="presets"><button class="btn" type="button" data-pre="j25">Taux de juin 2025 (2,00 % et 2,40 %)</button><button class="btn" type="button" data-pre="neg">Taux négatifs (2019)</button><button class="btn" type="button" data-pre="infl">Lutte contre l'inflation (2023)</button></div>
+    <div class="controls">
+      <div class="ctl"><label>Plancher : facilité de dépôt <span data-o="f"></span></label><input type="range" data-k="f" min="-1" max="5" step="0.05" value="2"></div>
+      <div class="ctl"><label>Plafond : prêt marginal <span data-o="c"></span></label><input type="range" data-k="c" min="-0.5" max="6" step="0.05" value="2.4"></div>
+      <div class="ctl"><label>Liquidités bancaires (manque ← → excès) <span data-o="L"></span></label><input type="range" data-k="L" min="-100" max="100" step="1" value="0"></div>
+    </div>
+    <div class="stepbar"><button class="btn" type="button" data-act="inj">Open market : la BCE injecte 20</button><button class="btn" type="button" data-act="ret">Open market : la BCE retire 20</button></div>
+    <canvas class="cv" data-c="cv" style="height:240px"></canvas>
+    <div class="readout"><span>Taux au jour le jour : <b data-o="t"></b></span><span>Largeur du couloir : <b data-o="w"></b></span></div>
+    <div class="readout" data-o="verdict"></div>
+  </div>
+  <details class="fold"><summary>🧒 L'analogie</summary><div class="body prose">
+    <p>Une rivière entre deux digues. Le niveau de l'eau (le taux au jour le jour) monte et descend avec les pluies (les besoins des banques), mais il ne peut jamais dépasser la digue haute ni descendre sous la digue basse. La BCE construit les digues et peut aussi ouvrir des vannes (l'open market) pour remettre l'eau au niveau qu'elle souhaite. Si elle surélève les deux digues, toute la rivière monte, et avec elle tous les canaux qui en partent : les taux des crédits.</p>
+  </div></details>
+  <details class="fold"><summary>🎓 Version ingénieur</summary><div class="body prose">
+    <p>Le polycopié (p. 26) donne trois objectifs à la politique monétaire européenne : contrôler la progression de la masse monétaire, surveiller l'évolution des taux d'intérêt, suivre le cours de l'euro sur le marché des changes. Les trois servent un mandat unique.</p>
+    <div class="def"><b>Stabilité des prix</b>Mission principale de la BCE, fixée par les traités européens. Elle la traduit par une cible d'inflation de 2 % à moyen terme, symétrique : un écart vers le haut ou vers le bas est également indésirable.</div>
+    <div class="def"><b>Taux au jour le jour</b>Taux auquel les banques se prêtent entre elles de la monnaie de banque centrale pour une nuit, sur le marché interbancaire. Dans la zone euro, sa référence s'appelle l'€STR. Tous les autres taux (crédits aux entreprises et aux ménages) se construisent au-dessus de lui.</div>
+    <div class="def"><b>Taux directeurs</b>Les trois taux fixés par la BCE : la facilité de dépôt (plancher, ce que rapporte un dépôt à la BCE), les opérations principales de refinancement (prêt à une semaine, au milieu), la facilité de prêt marginal (plafond, prêt d'urgence au jour le jour).</div>
+    <p>Aucune banque n'acceptera de prêter à une autre en dessous du plancher, puisqu'elle peut déposer à la BCE à ce taux. Aucune n'empruntera au-dessus du plafond, puisqu'elle peut emprunter à la BCE à ce taux. D'où le couloir.</p>
+    <div class="def"><b>Politique d'open market</b>Achats ou ventes de titres par la banque centrale sur le marché, ou prêts contre garantie. Acheter des titres injecte de la monnaie de banque centrale et fait baisser le taux au jour le jour ; en vendre la retire et le fait monter.</div>
+    <div class="fblock">trois instruments : réserves obligatoires · taux d'intervention (taux directeurs) · open market
+la BCE relève ses taux  →  le refinancement des banques coûte plus
+                        →  les taux des crédits montent  →  moins de crédits, moins de demande
+                        →  l'inflation ralentit (avec un délai d'un à deux ans)</div>
+    <p>Tes notes décrivent bien le mécanisme : un taux qui touche le plancher signale trop de liquidités (peu de demande de crédit, PIB qui stagne) ; un taux qui touche le plafond, trop peu (beaucoup de crédits). Depuis 2015, les rachats massifs de titres ont créé un excès durable de liquidités : le taux au jour le jour reste collé au plancher, et la facilité de dépôt est devenue le vrai taux directeur.</p>
+    <div class="trap"><b>À nuancer dans tes notes : « la BCE n'imprime jamais de billets »</b>Les billets en euros sont bien imprimés, par les banques centrales nationales (en France, par la Banque de France) avec l'autorisation de la BCE, qui en décide le volume. Ce qui est vrai : imprimer des billets ne crée pas de monnaie en soi, car les banques ne les obtiennent qu'en échange de monnaie de banque centrale qu'elles détiennent déjà ; et la BCE n'a pas le droit de financer directement les États (article 123 du traité sur le fonctionnement de l'UE).</div>
+    <p>Les <b>acteurs</b> : la BCE décide (son Conseil des gouverneurs réunit le directoire et les gouverneurs des banques centrales nationales) ; la Banque de France met en œuvre en France, notamment les opérations avec les banques françaises. Lors de la crise des subprimes (2008), le marché interbancaire s'est bloqué : les banques ne se faisaient plus confiance et refusaient de se prêter. La BCE a dû se substituer à lui.</p>
+  </div></details>
+  <details class="fold"><summary>✅ Questions de vérification</summary><div class="body">
+    <div class="q"><p>La BCE fixe un taux pour toute la zone euro. Pourquoi est-ce un problème quand l'Allemagne est en récession et que l'Espagne connaît une forte inflation ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Le bon remède est opposé : baisser les taux pour l'une, les monter pour l'autre. Un taux unique sera trop haut pour l'une et trop bas pour l'autre. Les pays n'ont plus que le budget pour compenser, ce qui donne tout son sens à la coordination budgétaire européenne (annexe sur le semestre européen).</div></details></div>
+    <div class="q"><p>Dans l'outil, mets un grand excès de liquidités. Pourquoi la BCE peut-elle alors piloter les taux en ne bougeant que le plancher ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Quand les banques ont toutes trop de liquidités, aucune ne cherche à emprunter, et celles qui prêtent acceptent le moindre rendement au-dessus de ce que paie la BCE : le taux au jour le jour colle au plancher. Le bouger revient alors à bouger directement le taux de marché. Le plafond ne sert plus qu'en cas d'urgence.</div></details></div>
+    <div class="q"><p>Une hausse des taux pour lutter contre l'inflation a un coût. Lequel, et pour qui ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Le crédit renchérit : moins d'achats immobiliers, moins d'investissement, plus de faillites d'entreprises endettées, donc plus de chômage. Les États endettés paient plus d'intérêts (bloc 17). Les épargnants y gagnent, les emprunteurs y perdent. La BCE accepte ce ralentissement pour éviter une inflation durable, qui pèse surtout sur les revenus fixes.</div></details></div>
+  </div></details>
+  <label class="seen"><input type="checkbox"> Concept revu</label>
+</article>
+
+<!-- 24 MARCHES DES CAPITAUX -->
+<article class="concept" data-id="c24">
+  <h3><span class="n">24</span>Les marchés des capitaux : monétaire et financier</h3>
+  <div class="why prose"><span class="part-t">🎯 Pourquoi</span><p>Une entreprise qui a besoin d'argent pour trois mois ne va pas au même endroit qu'un État qui emprunte pour dix ans. Les marchés des capitaux se découpent selon la durée et selon qui peut y accéder. Savoir où s'échange un titre, c'est savoir qui le fixe et ce que son prix signifie.</p></div>
+  <div class="wg" data-w="classify" data-set="capitaux">
+    <h4>🔬 Sur quel marché s'échange chaque opération ?</h4>
+    <p class="hint">Quatre compartiments, d'après le tableau de la p. 26 : le marché financier (titres longs) se divise en marché primaire (émission) et secondaire (revente, la Bourse) ; le marché monétaire (titres courts) en marché interbancaire, réservé aux banques, et marché des titres de créances négociables (TCN), ouvert à tous les agents.</p>
+    <div data-o="tab" class="ttwrap"></div>
+    <div class="row" style="margin-top:12px"><button class="btn primary" type="button" data-act="chk">Corriger</button><button class="btn" type="button" data-act="raz">Effacer</button><span data-o="score"></span></div>
+  </div>
+  <details class="fold"><summary>🧒 L'analogie</summary><div class="body prose">
+    <p>Le marché primaire, c'est la concession automobile : la voiture neuve y est vendue une seule fois, et l'argent va au constructeur. Le marché secondaire, c'est le site d'annonces d'occasion : la même voiture change de main, le constructeur ne touche plus rien, mais sans ce marché, personne n'oserait acheter du neuf, faute de pouvoir revendre.</p>
+  </div></details>
+  <details class="fold"><summary>🎓 Version ingénieur</summary><div class="body prose">
+    <div class="def"><b>Marché financier</b>Marché des capitaux à long terme (plus de 7 ans dans le découpage du cours) : actions et obligations. Accessible à tous les agents.</div>
+    <div class="def"><b>Marché primaire</b>Marché du « neuf », non localisé : un émetteur (État, entreprise) vend des titres nouveaux et reçoit l'argent. C'est là que l'Agence France Trésor place les OAT (bloc 17).</div>
+    <div class="def"><b>Marché secondaire</b>Marché de « l'occasion », organisé en Bourses : des investisseurs revendent des titres déjà émis. L'émetteur ne reçoit rien, mais ce marché donne la liquidité qui rend l'émission possible, et son prix révèle la confiance (le spread du bloc 17 se lit sur le secondaire).</div>
+    <div class="def"><b>Marché monétaire</b>Marché des capitaux à court terme (moins de 7 ans dans le cours). Il comprend le marché interbancaire et le marché des titres de créances négociables.</div>
+    <div class="def"><b>Marché interbancaire</b>Marché réservé aux banques et institutions financières, où elles s'échangent des liquidités (monnaie de banque centrale), souvent au jour le jour. C'est sur lui que la BCE agit (bloc 23).</div>
+    <div class="def"><b>Titres de créances négociables (TCN)</b>Titres de 10 jours à 7 ans, de montant unitaire élevé, à rémunération fixe, négociables auprès de tous les agents : certificats de dépôt (émis par les banques), billets de trésorerie (par les entreprises), bons du Trésor (par l'État).</div>
+    <div class="fblock">long terme (> 7 ans)  → marché financier : primaire (émission) · secondaire (Bourse)
+court terme (< 7 ans) → marché monétaire : interbancaire (banques) · TCN (tous les agents)</div>
+  </div></details>
+  <details class="fold"><summary>✅ Questions de vérification</summary><div class="body">
+    <div class="q"><p>Le cours d'une action s'effondre en Bourse. L'entreprise perd-elle de l'argent ? Pourquoi s'en inquiète-t-elle quand même ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Pas directement : l'argent de ses actions a été reçu une fois, sur le marché primaire ; ce qui s'échange ensuite se passe entre investisseurs. Mais elle s'en inquiète : une future augmentation de capital rapportera beaucoup moins, l'entreprise devient facile à racheter, et le cours bas signale que les investisseurs doutent de ses résultats futurs.</div></details></div>
+    <div class="q"><p>Pourquoi le marché interbancaire est-il fermé aux ménages et aux entreprises ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Parce qu'on y échange de la monnaie de banque centrale, que seules les banques détiennent sur leur compte à la banque centrale. Un ménage ne possède que de la monnaie scripturale, une créance sur sa banque. C'est aussi ce qui permet à la BCE de piloter précisément ce marché.</div></details></div>
+  </div></details>
+  <label class="seen"><input type="checkbox"> Concept revu</label>
+</article>
+
 </div></section>
 <section class="panel" id="formules"><div class="wrap">
   <h2>Formules</h2>
@@ -1095,9 +1428,151 @@ surcoût annuel d'une émission ≈ montant emprunté × spread
   <h2>Annexes</h2>
   <p class="lead">Les dossiers d'annexes étudiés en cours, un par carte. Chaque annexe reprend le plan, les chiffres et les citations à retenir, avec la source de chaque information. Les annexes suivantes viendront s'ajouter à la liste.</p>
   <div class="aidx">
+    <button type="button" class="aitem" data-goto="annexes#annexe-2"><span class="k">Annexe 2</span><b>Comprendre l'inflation</b><span class="k">IPC, boucle prix-salaires, BCE</span></button>
+    <button type="button" class="aitem" data-goto="annexes#annexe-3"><span class="k">Annexe 3</span><b>Quatre approches de l'écologie</b><span class="k">De la collapsologie à l'écomodernisme</span></button>
+    <button type="button" class="aitem" data-goto="annexes#annexe-4"><span class="k">Annexe 4</span><b>Transdev, une privatisation par étapes</b><span class="k">CDC, Veolia, Rethmann</span></button>
+    <button type="button" class="aitem" data-goto="annexes#annexe-5"><span class="k">Annexe 5</span><b>La dette publique et les OAT</b><span class="k">AFT, coupon, charge d'intérêts</span></button>
+    <button type="button" class="aitem" data-goto="annexes#annexe-6"><span class="k">Annexe 6</span><b>Marges de manœuvre et spirale de la dette</b><span class="k">Effet boule de neige, notation</span></button>
+    <button type="button" class="aitem" data-goto="annexes#annexe-se"><span class="k">Annexe</span><b>Le semestre européen</b><span class="k">3 % et 60 %, recommandations</span></button>
     <button type="button" class="aitem on" data-goto="annexes#annexe-7"><span class="k">Annexe 7 · oral du 16 novembre 2026</span><b>La concurrence : ententes, sanctions et limites</b><span class="k">3 articles des Echos</span></button>
-    <div class="aitem ph"><span class="k">Annexe suivante</span><b>À ajouter</b><span class="k">Place réservée</span></div>
   </div>
+
+
+<!-- ===================== ANNEXES 2 A 6 ET SEMESTRE EUROPEEN ===================== -->
+<div id="annexe-2">
+  <div class="chap"><span class="k">Annexe 2</span><h3>Comprendre l'inflation</h3><p>D'après tes notes de cours.</p></div>
+  <article class="acard">
+    <h3><span class="n">2</span>Une hausse générale et durable des prix</h3>
+    <div class="prose">
+      <div class="def"><b>Inflation</b>Hausse générale et durable du niveau des prix des biens et des services. Une hausse isolée (le carburant seul) n'est pas de l'inflation tant qu'elle ne se diffuse pas à l'ensemble des prix.</div>
+      <div class="def"><b>Indice des prix à la consommation (IPC)</b>Indice calculé par l'Insee à partir d'un panier de biens et services consommés par les ménages, pondérés selon leur part dans les dépenses. L'inflation est la variation de cet indice entre deux périodes.</div>
+      <div class="fblock">taux d'inflation = (IPC fin − IPC début) / IPC début
+exemple : IPC 100 → 104,9  →  inflation = 4,9 %</div>
+      <p><b>Deux origines</b> : une demande qui augmente plus vite que la production (inflation par la demande), ou des difficultés d'approvisionnement qui renchérissent les coûts, comme l'énergie après 2021 (inflation par les coûts). Les conséquences se diffusent ensuite à de nombreux produits.</p>
+      <div class="def"><b>Boucle prix-salaires</b>Les prix montent, les salariés obtiennent des hausses de salaires pour garder leur pouvoir d'achat, les coûts des entreprises augmentent, elles relèvent leurs prix, et ainsi de suite. C'est ce qui rend une inflation durable.</div>
+      <div class="fblock">prix ↗  →  salaires ↗  →  coûts des entreprises ↗  →  prix ↗</div>
+      <p><b>Pour lutter</b>, la BCE peut relever ses taux d'intérêt : le crédit devient plus cher, les ménages et les entreprises empruntent et dépensent moins, la demande baisse (bloc 23). Les États, eux, ont utilisé des aides ciblées, comme le bouclier tarifaire sur l'énergie.</p>
+      <div class="def"><b>Inflation ressentie</b>L'inflation est une moyenne : un ménage qui roule beaucoup ou qui consacre une grande part de son budget à l'alimentation et au chauffage subit une hausse de ses propres dépenses supérieure à l'IPC. D'où l'écart fréquent entre le chiffre officiel et ce que chacun constate.</div>
+      <div class="q"><p>Pourquoi une inflation modérée et stable (autour de 2 %) est-elle préférée à une inflation nulle ?</p>
+        <details><summary>Éléments de réponse</summary><div class="ans">Une inflation nulle est trop proche de la déflation, où les prix baissent : les ménages reportent leurs achats en attendant des prix plus bas, les entreprises voient leurs recettes fondre alors que leurs dettes restent fixes, et l'activité s'enfonce. Une petite inflation laisse aussi à la banque centrale de la marge pour baisser ses taux en cas de crise.</div></details></div>
+    </div>
+  </article>
+</div>
+
+<div id="annexe-3">
+  <div class="chap"><span class="k">Annexe 3</span><h3>Quatre approches de l'écologie</h3><p>D'après tes notes : « il n'y a pas vraiment de théorie plus pessimiste qu'une autre, ça dépend du point de vue ; expliquer les quatre ».</p></div>
+  <article class="acard">
+    <h3><span class="n">3</span>Du moins de croissance au plus de technologie</h3>
+    <div class="prose">
+      <p>Le cadre de départ est celui des <b>limites planétaires</b>.</p>
+      <div class="def"><b>Limites planétaires</b>Neuf seuils environnementaux (climat, biodiversité, cycles de l'azote et du phosphore, eau douce, sols, acidification des océans…) au-delà desquels la stabilité de la Terre est menacée. Le cadre a été proposé en 2009 par une équipe autour de Johan Rockström ; d'après le bilan de 2025, sept des neuf seuils sont dépassés.</div>
+    </div>
+    <div class="wg" data-w="ecolo">
+      <h4>🔬 Touche une approche sur l'axe</h4>
+      <p class="hint">L'axe de tes notes : à gauche, moins de croissance ; à droite, plus de technologie.</p>
+      <div class="stbar" data-o="bar"></div>
+      <div style="height:22px"></div>
+      <div class="card2" data-o="card"></div>
+    </div>
+    <div class="prose">
+      <div class="def"><b>Découplage</b>Faire croître le PIB tout en réduisant les émissions et la consommation de ressources. Relatif si les émissions augmentent moins vite que le PIB, absolu si elles baissent pendant que le PIB monte. Tout le débat entre ces approches porte sur la possibilité d'un découplage absolu suffisamment rapide.</div>
+      <div class="q"><p>La décroissance et l'écomodernisme partent du même constat. Sur quelle hypothèse s'opposent-ils vraiment ?</p>
+        <details><summary>Éléments de réponse</summary><div class="ans">Sur la vitesse et l'ampleur possibles du découplage. L'écomodernisme parie que la technologie (énergie bas carbone, efficacité) peut réduire l'impact plus vite que la croissance ne l'augmente. La décroissance juge que ce découplage absolu n'a jamais été observé à l'échelle et au rythme nécessaires, et qu'il faut donc réduire la production elle-même. C'est un désaccord empirique, pas seulement de valeurs.</div></details></div>
+    </div>
+  </article>
+</div>
+
+<div id="annexe-4">
+  <div class="chap"><span class="k">Annexe 4</span><h3>Transdev : quinze ans de privatisation par étapes</h3><p>D'après tes notes. Les seuils de contrôle sont au bloc 16.</p></div>
+  <article class="acard">
+    <h3><span class="n">4</span>Un service public passé sous contrôle privé</h3>
+    <div class="prose">
+      <p>Transdev exploite des transports publics (bus, tramways, trains) dans 19 pays d'après l'article étudié.</p>
+      <div class="fblock">1973  filiale de la Caisse des dépôts et consignations (CDC), donc à capitaux publics
+→     Veolia entre au capital (fusion Veolia Transdev, 2011)
+après 2010  finances difficiles ; la CDC redevient actionnaire majoritaire
+→     Veolia vend ses parts (30 %) au groupe familial allemand Rethmann
+2020-2022  fortes pertes (Covid, baisse de fréquentation)
+2024  redressement, chiffre d'affaires record
+2025  la CDC cède des parts à Rethmann, qui devient majoritaire : privatisation</div>
+      <div class="def"><b>Caisse des dépôts et consignations (CDC)</b>Institution financière publique créée en 1816, sous le contrôle du Parlement. Elle gère notamment l'épargne réglementée (livret A) et investit dans des entreprises d'intérêt général. Une entreprise qu'elle contrôle est une entreprise publique au sens de l'Insee.</div>
+      <p>Ce que tes notes retiennent de Rethmann : effectifs doublés, chiffre d'affaires multiplié par deux, majorité des bénéfices réinvestie. L'État reste présent au capital, mais en minoritaire.</p>
+      <div class="q"><p>Le service reste le même pour l'usager du bus. Qu'est-ce qui change vraiment quand l'opérateur passe sous contrôle étranger ?</p>
+        <details><summary>Éléments de réponse</summary><div class="ans">Le centre de décision : les choix d'investissement, de localisation des sièges et de réponse aux appels d'offres se prennent ailleurs, selon les intérêts d'un actionnaire privé. Les collectivités gardent la main par les contrats de délégation (tarifs, fréquences), mais perdent la possibilité de passer par l'actionnaire public. Avec une part restante de plus d'un tiers, l'État conserverait une minorité de blocage (bloc 16) ; en dessous, il ne peut plus s'opposer seul aux décisions extraordinaires.</div></details></div>
+      <div class="trap"><b>À vérifier</b>Les dates et pourcentages viennent de tes notes ; je ne les ai pas recoupés. Vérifie notamment la part exacte détenue par chacun après 2025 dans l'article de l'annexe.</div>
+    </div>
+  </article>
+</div>
+
+<div id="annexe-5">
+  <div class="chap"><span class="k">Annexe 5</span><h3>La dette publique et les OAT</h3><p>D'après tes notes. À relier aux blocs 17 et 19.</p></div>
+  <article class="acard">
+    <h3><span class="n">5</span>Emprunter pour combler le déficit</h3>
+    <div class="prose">
+      <div class="def"><b>Dette publique</b>Ensemble des emprunts des administrations publiques non encore remboursés, mesurée en brut (sans déduire les actifs détenus) au sens de Maastricht. Elle augmente chaque année du montant du déficit.</div>
+      <div class="def"><b>Agence France Trésor (AFT)</b>Service du ministère de l'Économie qui gère la dette et la trésorerie de l'État : elle émet les OAT, par adjudications sur le marché primaire.</div>
+      <div class="def"><b>Coupon</b>Intérêt annuel versé par une obligation, fixé à l'émission en pourcentage de la valeur nominale (le montant remboursé à l'échéance).</div>
+      <div class="def"><b>Émission avec prime (surcote)</b>Vente d'une obligation au-dessus de sa valeur nominale, parce que son coupon est plus élevé que les taux du marché du moment. Quand la BCE maintenait des taux très bas, l'État a souvent émis ainsi : il encaissait plus aujourd'hui, en échange de coupons plus élevés ensuite.</div>
+      <div class="fblock">charge d'intérêts de l'État : ≈ 28 Md€ en 2020 → environ le double en 2025 (tes notes)
+budget 2025 exécuté : charge de la dette 51,6 Md€ (bloc 19)
+effort annoncé : environ 25 Md€ d'économies, qui pèsent à leur tour sur la croissance</div>
+      <p>Tes notes concluent que c'est la hausse des taux de marché, et pas la BCE, qui rend la dette coûteuse. À nuancer : les taux de marché combinent les taux directeurs de la BCE, qui ont fortement monté en 2022-2023, et la prime de risque propre à la France, le spread du bloc 17. Les deux ont joué.</p>
+      <div class="q"><p>Couper 25 Md€ de dépenses réduit le déficit, mais pas forcément d'autant. Pourquoi parle-t-on de cercle vicieux ?</p>
+        <details><summary>Éléments de réponse</summary><div class="ans">Moins de dépenses publiques, c'est moins de demande : par le multiplicateur (bloc 6), le PIB ralentit, donc les recettes fiscales baissent et le ratio dette sur PIB peut même monter à court terme. L'effet net dépend de la taille du multiplicateur et de la confiance des prêteurs : si l'effort fait baisser le spread, l'économie sur les intérêts compense en partie.</div></details></div>
+    </div>
+  </article>
+</div>
+
+<div id="annexe-6">
+  <div class="chap"><span class="k">Annexe 6</span><h3>Les marges de manœuvre de l'État et la spirale de l'endettement</h3><p>D'après tes notes.</p></div>
+  <article class="acard">
+    <h3><span class="n">6</span>Quand la dette fait la dette</h3>
+    <div class="prose">
+      <p>L'État ajuste son budget pour allouer (infrastructures), redistribuer et stabiliser (bloc 18). Avec une forte dette, ces marges se réduisent, parce qu'une part croissante des recettes part en intérêts.</p>
+      <div class="def"><b>Spirale (ou effet boule de neige) de l'endettement</b>Déficit → emprunt → dette → intérêts → déficit plus grand. Elle s'emballe quand le taux d'intérêt payé sur la dette dépasse le taux de croissance du PIB en valeur.</div>
+      <div class="fblock">dette (% PIB) l'an prochain = dette × (1 + taux d'intérêt) / (1 + croissance en valeur) − solde primaire
+la dette se stabilise si : solde primaire = dette × (taux − croissance) / (1 + croissance)</div>
+    </div>
+    <div class="wg" data-w="dette">
+      <h4>🔬 La dette sur 20 ans</h4>
+      <p class="hint">Ordres de grandeur de la France en 2025 dans le préréglage : dette autour de 114 % du PIB, taux moyen payé environ 2,1 %, croissance en valeur 1,9 %, déficit primaire 2,8 % du PIB (déficit public de 5,1 % moins environ 2,3 points d'intérêts). Le pointillé est le solde primaire qui stabiliserait la dette.</p>
+      <div class="presets"><button class="btn" type="button" data-pre="fr25">France 2025 (ordres de grandeur)</button><button class="btn" type="button" data-pre="taux">Taux qui montent à 4 %</button><button class="btn" type="button" data-pre="crois">Croissance de 4 % en valeur</button><button class="btn" type="button" data-pre="eq">Excédent primaire de 1 %</button></div>
+      <div class="controls">
+        <div class="ctl"><label>Dette de départ <span data-o="d0"></span></label><input type="range" data-k="d0" min="20" max="200" step="1" value="114"></div>
+        <div class="ctl"><label>Taux d'intérêt moyen payé <span data-o="r"></span></label><input type="range" data-k="r" min="0" max="8" step="0.1" value="2.1"></div>
+        <div class="ctl"><label>Croissance du PIB en valeur <span data-o="g"></span></label><input type="range" data-k="g" min="-2" max="8" step="0.1" value="1.9"></div>
+        <div class="ctl"><label>Solde primaire (% du PIB) <span data-o="sp"></span></label><input type="range" data-k="sp" min="-6" max="4" step="0.1" value="-2.8"></div>
+      </div>
+      <canvas class="cv" data-c="cv" style="height:230px"></canvas>
+      <div class="readout"><span>Dette dans 20 ans : <b data-o="d20"></b></span><span>Solde primaire stabilisant : <b data-o="spe"></b></span><span>Intérêts la 1re année : <b data-o="int"></b></span></div>
+      <div class="readout" data-o="verdict"></div>
+    </div>
+    <div class="prose">
+      <div class="def"><b>Agence de notation</b>Entreprise privée (S&amp;P, Moody's, Fitch) qui évalue la capacité d'un emprunteur, ici un État, à rembourser sa dette, sur une échelle de AAA (risque minimal) à D (défaut). Une note plus basse fait en général monter le taux exigé.</div>
+      <p>La contrainte financière se combine, selon tes notes, avec des contraintes sociales, politiques et internationales : le coût de l'emprunt augmente quand les taux d'obligations montent, et la marge de manœuvre de l'État dépend de sa capacité à financer durablement son action.</p>
+      <div class="trap"><b>À mettre à jour dans tes notes : « perte de la note souveraine à AA- »</b>Fitch avait abaissé la France à AA- en 2023. En 2025, Fitch (septembre) et S&amp;P (octobre) l'ont abaissée à A+. Vérifie la note en vigueur au moment de ton examen, elle a pu changer depuis.</div>
+      <div class="trap"><b>À nuancer : « la dette est la somme des déficits »</b>C'est l'essentiel, mais pas tout : la dette varie aussi avec les besoins de trésorerie et les opérations financières de l'État. Et en pourcentage du PIB, elle peut baisser malgré un déficit, si la croissance en valeur est assez forte : c'est ce que montre l'outil.</div>
+    </div>
+  </article>
+</div>
+
+<div id="annexe-se">
+  <div class="chap"><span class="k">Annexe</span><h3>Le semestre européen</h3><p>D'après tes notes.</p></div>
+  <article class="acard">
+    <h3><span class="n">€</span>Coordonner les budgets de pays qui partagent une monnaie</h3>
+    <div class="prose">
+      <div class="def"><b>Semestre européen</b>Cycle annuel de coordination des politiques économiques et budgétaires des pays de l'Union, créé en 2010 (premier cycle en 2011) après la crise financière de 2008 et la crise des dettes souveraines. La Commission européenne analyse chaque pays et lui adresse des recommandations.</div>
+      <p>Pourquoi : les économies sont connectées, et dans la zone euro la politique monétaire est commune (bloc 23). Les dérapages budgétaires d'un pays peuvent faire monter les taux et la défiance pour tous. Le suivi porte sur le déficit et la dette, puis sur le PIB, l'investissement, le chômage et l'emploi.</p>
+      <div class="fblock">valeurs de référence (traité de Maastricht, 1992 ; pacte de stabilité, 1997)
+déficit public ≤ 3 % du PIB      dette publique ≤ 60 % du PIB
+France 2025 : déficit ≈ 5,1 % du PIB (bloc 19) · dette au-delà de 110 % (graphique p. 21)</div>
+      <p>D'après l'article de ton annexe, seulement 9 % des recommandations sont mises en œuvre intégralement : la Commission recommande, mais ne peut pas imposer un budget à un parlement national.</p>
+      <div class="q"><p>Pourquoi un pays de la zone euro a-t-il plus besoin d'une discipline budgétaire commune qu'un pays qui a sa propre monnaie ?</p>
+        <details><summary>Éléments de réponse</summary><div class="ans">Il ne peut ni dévaluer ni demander à sa banque centrale de baisser ses taux pour lui seul : le budget est son seul instrument d'ajustement, ce qui pousse à l'utiliser beaucoup. Et ses excès ont un coût pour les autres : une crise de la dette dans un pays peut forcer la BCE ou les partenaires à intervenir. La règle commune protège la monnaie partagée.</div></details></div>
+    </div>
+  </article>
+</div>
+<!-- ===================== FIN ANNEXES 2 A 6 ===================== -->
 
 <!-- ===================== ANNEXE 7 ===================== -->
 <div id="annexe-7">
@@ -1859,7 +2334,7 @@ IMPL.van={
 /* ---------- 15. contributions à la croissance ---------- */
 const CW=[["gC","Conso. ménages",53,1],["gA","Conso. APU",24,1],["gI","FBCF",24,1],["gX","Exportations",33,1],["gM","Importations",34.5,-1]];
 IMPL.contrib={
-  presets:{matelas:{gC:1.5,gA:0,gI:0,gX:0,gM:0,dS:0},turbo:{gC:1.5,gA:1,gI:5,gX:0,gM:0,dS:0},fuite:{gC:3,gA:0,gI:0,gX:0,gM:4,dS:0},rec:{gC:0.3,gA:2,gI:-9,gX:-11,gM:-9,dS:-1}},
+  presets:{matelas:{gC:1.5,gA:0,gI:0,gX:0,gM:0,dS:0},turbo:{gC:1.5,gA:1,gI:5,gX:0,gM:0,dS:0},fuite:{gC:3,gA:0,gI:0,gX:0,gM:4,dS:0},rec:{gC:0.3,gA:2,gI:-9,gX:-11,gM:-9,dS:-1},ins25:{gC:0.5,gA:0.6,gI:0.5,gX:2.3,gM:2.8,dS:0.5}},
   draw:function(W){
     const rows=CW.map(function(r){ const g=W.v(r[0]); W.o[r[0]].textContent=pc(g,1); return [r[1],r[2]*g/100*r[3]]; });
     const dS=W.v("dS"); W.o.dS.textContent=(dS>0?"+":"")+fr(dS,1).replace("-","−")+" pt";
@@ -1936,6 +2411,267 @@ IMPL.budget={
     W.o.oat.textContent=fr(bund+spr/100,2)+" %";
     W.o.y1.textContent=fr(ex,2)+" Md€";
     W.o.cum.textContent=fr(cum,1)+" Md€ en "+n+" an"+(n>1?"s":"");
+  }
+};
+
+
+/* ---------- 18 et 24. classement générique ---------- */
+const CLASSIFY={
+  fonctions:{
+    cats:{"":"— choisir —",aff:"Affectation (allocation)",red:"Redistribution",stab:"Stabilisation conjoncturelle",str:"Politique structurelle"},
+    items:[
+      ["Construire une nouvelle ligne de TGV","aff","Financer un équipement que le marché ne fournirait pas seul : affectation des ressources."],
+      ["Financer l'école publique gratuite","aff","Produire un service non marchand pour tous, payé par l'impôt : affectation."],
+      ["Un impôt sur le revenu à taux progressif","red","Il prélève une part plus grande des hauts revenus : redistribution par la fiscalité."],
+      ["Verser le RSA","red","Transfert social sans contrepartie directe vers les ménages modestes : redistribution."],
+      ["Les allocations familiales","red","Transfert social vers les familles : redistribution (horizontale, entre ménages avec et sans enfants)."],
+      ["Baisser temporairement la TVA pendant une récession","stab","Mesure temporaire pour soutenir la demande à court terme : stabilisation, politique de relance."],
+      ["Le chômage partiel massif pendant le Covid","stab","Amortir un choc passager en maintenant les revenus : stabilisation conjoncturelle."],
+      ["Geler les dépenses publiques en période de surchauffe","stab","Freiner la demande à court terme : stabilisation, politique de rigueur."],
+      ["Reculer l'âge de départ à la retraite","str","Modifier durablement le financement et le marché du travail : effets sur des années, politique structurelle."],
+      ["Un crédit d'impôt recherche permanent","str","Encourager l'innovation sur le long terme : politique structurelle."]
+    ],
+    score:function(ok,n){ return ok===n?" : parfait.":ok>=n-2?" : presque. Relis l'horizon de chaque mesure (temporaire ou durable).":" : demande-toi pour chaque mesure : produire, corriger les revenus, amortir une crise, ou changer l'économie à long terme ?"; }
+  },
+  capitaux:{
+    cats:{"":"— choisir —",prim:"Financier, marché primaire",sec:"Financier, marché secondaire (Bourse)",inter:"Monétaire, marché interbancaire",tcn:"Monétaire, titres de créances négociables"},
+    items:[
+      ["L'État émet une OAT neuve à 10 ans","prim","Titre long, vendu pour la première fois : l'argent va à l'État. Marché primaire."],
+      ["Tu achètes en Bourse des actions TotalEnergies à un autre épargnant","sec","Titre déjà émis qui change de main : marché secondaire. L'entreprise ne reçoit rien."],
+      ["Une banque prête 500 millions d'euros à une autre banque pour une nuit","inter","Échange de liquidités entre banques, au jour le jour : marché interbancaire."],
+      ["Une grande entreprise émet un billet de trésorerie à 3 mois","tcn","Titre court, ouvert à tous les investisseurs : titre de créance négociable."],
+      ["L'État émet un bon du Trésor à 6 mois","tcn","Titre court de l'État : titre de créance négociable (marché monétaire)."],
+      ["Une start-up entre en Bourse et vend ses premières actions","prim","Introduction en Bourse : émission de titres nouveaux, l'argent va à l'entreprise. Marché primaire."],
+      ["Un fonds revend une OAT achetée il y a deux ans","sec","Titre long déjà émis, revendu : marché secondaire. C'est sur ce marché qu'on lit le spread du bloc 17."],
+      ["Une banque émet un certificat de dépôt à 1 an","tcn","Titre court émis par une banque, négociable auprès de tous : TCN."]
+    ],
+    score:function(ok,n){ return ok===n?" : parfait.":" : deux questions à se poser : le titre est-il long ou court ? Est-il neuf, ou déjà émis et revendu ?"; }
+  }
+};
+IMPL.classify={
+  init:function(W){
+    const D=CLASSIFY[W.root.dataset.set];
+    let h='<table class="gtable"><thead><tr><th>Mesure ou opération</th><th>Catégorie</th></tr></thead><tbody>';
+    D.items.forEach(function(g,i){ h+='<tr data-i="'+i+'"><td>'+g[0]+'<span class="why2" hidden></span></td><td><select aria-label="Catégorie">'+Object.keys(D.cats).map(function(k){return '<option value="'+k+'">'+D.cats[k]+'</option>';}).join("")+'</select></td></tr>'; });
+    W.o.tab.innerHTML=h+'</tbody></table>';
+    W.root.querySelector("[data-act=chk]").addEventListener("click",function(){
+      let ok=0; W.o.tab.querySelectorAll("tr[data-i]").forEach(function(tr){ const g=D.items[+tr.dataset.i], v=tr.querySelector("select").value, sp=tr.querySelector(".why2");
+        tr.classList.toggle("ok",v===g[1]); tr.classList.toggle("ko",v!==g[1]); if(v===g[1]) ok++;
+        sp.hidden=false; sp.textContent=(v===g[1]?"✓ ":"→ "+D.cats[g[1]]+". ")+g[2]; });
+      W.o.score.innerHTML="<b>"+ok+" / "+D.items.length+"</b>"+D.score(ok,D.items.length);
+    });
+    W.root.querySelector("[data-act=raz]").addEventListener("click",function(){ W.o.tab.querySelectorAll("tr[data-i]").forEach(function(tr){ tr.classList.remove("ok","ko"); tr.querySelector("select").value=""; tr.querySelector(".why2").hidden=true; }); W.o.score.textContent=""; });
+  },
+  draw:function(){}
+};
+
+/* ---------- 19. loi de finances et budget 2025 ---------- */
+const LFSTEPS=[
+  ["Année N−1 : élaboration","Le Gouvernement prépare le projet de loi de finances (arbitrages entre ministères au printemps et à l'été) et le dépose au Parlement à l'automne."],
+  ["Fin N−1 : vote de la LFI","Le Parlement examine et vote la loi de finances initiale avant le 1er janvier. La Constitution lui laisse 70 jours ; au-delà, le Gouvernement peut l'adopter par ordonnance."],
+  ["Année N : exécution et LFR","Le budget est exécuté. Si la conjoncture change (crise, recettes plus faibles), le Parlement vote des lois de finances rectificatives qui modifient la LFI en cours d'année."],
+  ["N+1 : approbation des comptes","Le Parlement vote la loi qui constate les recettes et dépenses réellement exécutées en N (l'ancienne loi de règlement), après certification de la Cour des comptes. Le schéma de ton cours la place à la frontière de N+2 : c'est le contrôle a posteriori."]
+];
+const LF0={ir:94.944,tva:98.067,is:59.918,autresF:103.47,nonF:23.992,fdc:7.353, pers:156.183,inter:138.996,dette:51.583,fonct:70.074,invest:22.195,autresD:2.164,psr:69.036, divers:-1.718};
+IMPL.lf={
+  presets:{exe:{ir:0,tva:0,is:0,pers:0,inter:0,dette:0},tva:{ir:0,tva:10,is:0,pers:0,inter:0,dette:0},gel:{ir:0,tva:0,is:0,pers:-3,inter:-5,dette:0},taux:{ir:0,tva:0,is:0,pers:0,inter:0,dette:30}},
+  init:function(W){
+    W.o.steps.innerHTML=LFSTEPS.map(function(s,i){ return '<button class="chip" type="button" data-i="'+i+'" aria-pressed="'+(i===1)+'">'+s[0]+'</button>'; }).join("");
+    const show=function(i){ W.o.step.innerHTML="<h5>"+LFSTEPS[i][0]+"</h5><p>"+LFSTEPS[i][1]+"</p>"; W.o.steps.querySelectorAll(".chip").forEach(function(b){ b.setAttribute("aria-pressed",+b.dataset.i===i?"true":"false"); }); };
+    W.o.steps.addEventListener("click",function(e){ const b=e.target.closest("[data-i]"); if(b) show(+b.dataset.i); });
+    show(1);
+  },
+  draw:function(W){
+    const k=function(n){ const v=W.v(n); W.o[n].textContent=(v>0?"+":"")+v+" %"; return 1+v/100; };
+    const ir=LF0.ir*k("ir"), tva=LF0.tva*k("tva"), is=LF0.is*k("is"), pers=LF0.pers*k("pers"), inter=LF0.inter*k("inter"), dette=LF0.dette*k("dette");
+    const rec=[["TVA",tva],["Impôt sur le revenu",ir],["Impôt sur les sociétés",is],["Autres impôts",LF0.autresF],["Non fiscales et fonds de concours",LF0.nonF+LF0.fdc]];
+    const dep=[["Personnel",pers],["Intervention",inter],["Fonctionnement",LF0.fonct],["Charge de la dette",dette],["Investissement",LF0.invest],["Autres",LF0.autresD],["Prélèvements sur recettes",LF0.psr]];
+    const R=rec.reduce(function(s,x){return s+x[1];},0), Dp=dep.reduce(function(s,x){return s+x[1];},0), sol=R-Dp+LF0.divers;
+    const F=fit(W.c.cv), c=F.ctx, w=F.w, h=F.h, top=22, bh=Math.min(54,(h-top-30)/2), lx=86, sc=(w-lx-14)/560;
+    c.font="600 12px "+css("--ui"); c.fillStyle=css("--ink"); c.textAlign="left";
+    const pal=["--odd","--even","--ca","--cb","--pos","--neg","--off"];
+    [[rec,"Recettes",top],[dep,"Dépenses",top+bh+30]].forEach(function(row){
+      let x=lx; c.fillStyle=css("--ink"); c.font="600 12px "+css("--ui"); c.fillText(row[1],4,row[2]+bh/2+4);
+      row[0].forEach(function(p,i){ const ww=p[1]*sc; c.fillStyle=css(pal[i%pal.length]); c.fillRect(x,row[2],Math.max(0,ww-1),bh);
+        if(ww>46){ c.fillStyle="#fff"; c.font="11px "+css("--ui"); c.save(); c.beginPath(); c.rect(x,row[2],ww-2,bh); c.clip(); c.fillText(p[0],x+4,row[2]+15); c.font="11px "+css("--mono"); c.fillText(fr(p[1],1),x+4,row[2]+30); c.restore(); }
+        x+=ww; });
+      c.fillStyle=css("--muted"); c.font="11px "+css("--mono"); c.textAlign="left"; c.fillText(fr(row[0].reduce(function(s,p){return s+p[1];},0),1)+" Md€",Math.min(x+4,w-70),row[2]-4);
+    });
+    W.o.rec.textContent=fr(R,1)+" Md€"; W.o.dep.textContent=fr(Dp,1)+" Md€";
+    W.o.sol.textContent=(sol>0?"+":"")+fr(sol,1).replace("-","−")+" Md€";
+    const d=sol-(-124.205);
+    let v= Math.abs(d)<0.05?"Solde exécuté en 2025. Les recettes ne couvrent qu’environ trois quarts des dépenses de l’État.":
+      "Par rapport à l’exécution 2025, le solde "+(d>0?"s’améliore":"se dégrade")+" de "+fr(Math.abs(d),1)+" Md€.";
+    if(W.v("dette")>0) v+=" La charge de la dette ne se pilote pas : elle dépend des taux auxquels l’État a emprunté.";
+    if(W.v("tva")>0) v+=" Attention : l’outil suppose que la consommation ne réagit pas à la hausse de TVA, ce qui surestime la recette.";
+    W.o.verdict.innerHTML=v;
+  }
+};
+
+/* ---------- 20. structures de marché ---------- */
+const MKT={
+  "1-1":["Monopole bilatéral","Un seul vendeur face à un seul acheteur : le prix se fixe par négociation, rapport de force pur. Exemple : un fabricant unique de rames TGV face à la SNCF."],
+  "1-2":["Monopole contrarié","Un seul vendeur, mais face à quelques gros acheteurs qui peuvent lui résister. Exemple : un fournisseur unique de composants face à trois constructeurs."],
+  "1-3":["Monopole","Un seul vendeur face à une multitude d'acheteurs : il fixe sa quantité, donc le prix, sous la seule contrainte de la demande. Exemple : un réseau ferré ou une autoroute."],
+  "2-1":["Monopsone contrarié","Un seul acheteur face à quelques vendeurs : l'acheteur domine, mais les vendeurs peuvent se coordonner. Exemple : la Défense face à quelques industriels de l'armement."],
+  "2-2":["Oligopole bilatéral","Quelques vendeurs face à quelques acheteurs : négociations entre grands groupes. Exemple : les grands constructeurs aéronautiques et les grandes compagnies."],
+  "2-3":["Oligopole","Quelques vendeurs face à une multitude d'acheteurs : chacun surveille les autres, entre guerre des prix et entente. Exemples : opérateurs téléphoniques, carburants."],
+  "3-1":["Monopsone","Un seul acheteur face à une multitude de vendeurs : il impose le prix. Exemple : une coopérative unique face aux producteurs de lait d'une région."],
+  "3-2":["Oligopsone","Quelques acheteurs face à une multitude de vendeurs. Exemple : les quatre ou cinq centrales d'achat de la grande distribution face aux agriculteurs."],
+  "3-3":["Concurrence","Une multitude de vendeurs et d'acheteurs : personne ne fixe seul le prix. Si les cinq hypothèses sont réunies, c'est la concurrence pure et parfaite."]
+};
+const HYP=[
+  ["h1","Atomicité","Quelques acteurs deviennent assez gros pour influencer le prix : on glisse vers l'oligopole ou le monopole."],
+  ["h2","Homogénéité","Les produits se différencient (marque, qualité) : chaque vendeur retrouve un petit pouvoir sur son prix. C'est la concurrence monopolistique."],
+  ["h3","Libre entrée et sortie","Des barrières (licence, brevet, coût d'investissement énorme) protègent les entreprises en place : leurs profits ne sont plus rognés par de nouveaux venus."],
+  ["h4","Transparence","Les acheteurs ne connaissent pas tous les prix : un vendeur peut vendre plus cher sans perdre ses clients. C'est le cas Payot de l'annexe 7, qui ne pouvait pas s'approvisionner ailleurs."],
+  ["h5","Fluidité","Les facteurs ne se déplacent pas librement vers les activités les plus rentables (main-d'œuvre peu mobile, capital immobilisé) : les écarts de prix et de profits persistent."]
+];
+IMPL.marche={
+  draw:function(W){
+    const o=+W.v("o"), d=+W.v("d"), key=o+"-"+d, L=["Unique","Petit nombre","Multiple"];
+    let h='<table class="tt"><thead><tr><th>demande \\ offre</th>'+L.map(function(x){return "<th>"+x+"</th>";}).join("")+'</tr></thead><tbody>';
+    [1,2,3].forEach(function(dd){ h+='<tr><th>'+L[dd-1]+'</th>'; [1,2,3].forEach(function(oo){ const k=oo+"-"+dd, on=k===key; h+='<td class="click'+(on?' sep':'')+'" data-o2="'+oo+'" data-d2="'+dd+'" style="font-family:var(--ui);'+(on?'background:var(--ink);color:var(--surface);font-weight:600':'')+'">'+MKT[k][0]+'</td>'; }); h+='</tr>'; });
+    W.o.tab.innerHTML=h+'</tbody></table>';
+    if(!W.bound){ W.o.tab.addEventListener("click",function(e){ const td=e.target.closest("[data-o2]"); if(td){ W.k.o.value=td.dataset.o2; W.k.d.value=td.dataset.d2; IMPL.marche.draw(W); } }); W.bound=true; }
+    W.o.card.innerHTML="<h5>"+MKT[key][0]+"</h5><p>"+MKT[key][1]+"</p>";
+    const off=HYP.filter(function(x){ return !W.v(x[0]); });
+    let t;
+    if(!off.length) t= key==="3-3"?'<p class="verdict-ok">Les cinq hypothèses tiennent : concurrence pure et parfaite. Chaque entreprise est preneuse de prix, et l’équilibre est un optimum de Pareto.</p>':'<p>Les hypothèses de transparence, d’homogénéité ou de fluidité peuvent tenir, mais avec ce nombre d’acteurs l’atomicité est déjà rompue : ce n’est pas de la concurrence pure.</p>';
+    else t='<p class="verdict-no">Concurrence imparfaite.</p>'+off.map(function(x){ return "<p><b>Sans "+x[1].toLowerCase()+"</b> : "+x[2]+"</p>"; }).join("");
+    W.o.hyp.innerHTML=t;
+  }
+};
+
+/* ---------- 21. formes de la monnaie et agrégats ---------- */
+const FORMES=[
+  ["Pièces",0.8,"--cb","Monnaie divisionnaire : moins de 1 %. Chaque pays de la zone euro frappe ses pièces, avec une face nationale ; toutes circulent partout."],
+  ["Billets",5,"--even","Monnaie fiduciaire : environ 5 % selon ton cours (davantage dans la zone euro, de l'ordre de 10 à 15 % selon l'agrégat). Sa valeur repose sur la confiance."],
+  ["Dépôts sur les comptes",94.2,"--odd","Monnaie scripturale : environ 94 %. Elle circule par chèque, virement, prélèvement ou carte. C'est la monnaie que créent les banques en accordant des crédits (bloc 22)."]
+];
+const AGR=[
+  ["Pièces et billets","M1","Monnaie la plus liquide : utilisable immédiatement."],
+  ["Compte courant","M1","Dépôt à vue : utilisable immédiatement par carte ou virement."],
+  ["Livret A","M2","Dépôt remboursable avec un préavis de moins de 3 mois : presque aussi disponible, mais il faut un virement vers le compte courant pour payer."],
+  ["Dépôt à terme 1 an","M2","Dépôt à durée convenue de moins de 2 ans : M2."],
+  ["Parts de fonds monétaire","M3","Instrument négociable du marché monétaire : M3. Il faut le revendre pour obtenir de la monnaie."],
+  ["Plan épargne logement (PEL)","hors M3","Épargne bloquée à plus de 2 ans : elle ne fait partie d'aucun agrégat monétaire, c'est un placement."],
+  ["Actions en Bourse","hors M3","Titres financiers dont la valeur varie : ce n'est pas de la monnaie, même si on peut les vendre rapidement."]
+];
+IMPL.formes={
+  init:function(W){
+    W.o.bar.innerHTML=FORMES.map(function(f,i){ return '<div data-i="'+i+'" style="flex:'+Math.max(f[1],16)+';background:var('+f[2]+');cursor:pointer" title="'+f[0]+'">'+f[0]+' '+(f[1]<1?"< 1":fr(f[1],0))+' %</div>'; }).join("");
+    const show=function(i){ W.o.card.innerHTML="<h5>"+FORMES[i][0]+"</h5><p>"+FORMES[i][3]+"</p>"; };
+    W.o.bar.addEventListener("click",function(e){ const b=e.target.closest("[data-i]"); if(b) show(+b.dataset.i); });
+    show(2);
+    W.o.chips.innerHTML=AGR.map(function(a,i){ return '<button class="chip" type="button" data-i="'+i+'" aria-pressed="'+(i===2)+'">'+a[0]+'</button>'; }).join("");
+    const sa=function(i){ const a=AGR[i]; W.o.chips.querySelectorAll(".chip").forEach(function(b){ b.setAttribute("aria-pressed",+b.dataset.i===i?"true":"false"); });
+      const inc=a[1]==="M1"?"M1, donc aussi M2 et M3":a[1]==="M2"?"M2, donc aussi M3 (pas M1)":a[1]==="M3"?"M3 seulement":"aucun agrégat";
+      W.o.agr.innerHTML="<h5>"+a[0]+" → "+inc+"</h5><p>"+a[2]+"</p>"; };
+    W.o.chips.addEventListener("click",function(e){ const b=e.target.closest("[data-i]"); if(b) sa(+b.dataset.i); });
+    sa(2);
+  },
+  draw:function(){}
+};
+
+/* ---------- 22. création et destruction monétaire d'un crédit ---------- */
+IMPL.credit={
+  presets:{cours:{P:6800,r:3,n:28,m:1,ro:1},auto:{P:20000,r:5,n:60,m:1,ro:1},immo:{P:200000,r:3.5,n:240,m:1,ro:1}},
+  draw:function(W){
+    const P=W.v("P"), r=W.v("r"), n=W.v("n"), ro=W.v("ro"), i=r/1200;
+    W.k.m.max=n; const m=Math.min(W.v("m"),n);
+    W.o.P.textContent=eur(P); W.o.r.textContent=fr(r,1)+" %"; W.o.n.textContent=n+" mois"+(n>=24?" ("+fr(n/12,1)+" ans)":""); W.o.m.textContent=m; W.o.ro.textContent=fr(ro,1)+" %";
+    const A= i>0? P*i/(1-Math.pow(1+i,-n)) : P/n;
+    const rest=[P]; let k=P, ti=0, im=0, cm=0;
+    for(let t=1;t<=n;t++){ const it=k*i, ct=A-it; if(t===m){ im=it; cm=ct; } ti+=it; k=Math.max(0,k-ct); rest.push(k); }
+    const U=P>=10000?1000:1, Pu=P/U;
+    const g0=chart(W.c.cv,[0,n],[0,Pu*1.05],{xt:lin(0,n,Math.min(6,n)).map(Math.round),yt:lin(0,Pu,4).map(function(v){return Math.round(v*10)/10;}),xl:"mois",yl:"monnaie encore en circulation ("+(U>1?"milliers d'€":"€")+")"});
+    const g={ctx:g0.ctx,X:g0.X,Y:function(v){ return g0.Y(v/U); }};
+    const c=g.ctx;
+    c.save(); c.fillStyle=css("--odd"); c.globalAlpha=0.18; c.beginPath(); c.moveTo(g.X(0),g.Y(0)); rest.forEach(function(v,t){ c.lineTo(g.X(t),g.Y(v)); }); c.lineTo(g.X(n),g.Y(0)); c.closePath(); c.fill(); c.restore();
+    curve(g,lin(0,n,n),function(t){ return rest[Math.round(t)]; },css("--odd"),2.4);
+    c.fillStyle=css("--ink"); c.beginPath(); c.arc(g.X(m),g.Y(rest[m]),5,0,7); c.fill();
+    c.save(); c.strokeStyle=css("--neg"); c.lineWidth=3; c.beginPath(); c.moveTo(g.X(m),g.Y(rest[m-1])); c.lineTo(g.X(m),g.Y(rest[m])); c.stroke(); c.restore();
+    W.o.A.textContent=eur(A,2); W.o.ia.textContent=eur(im,2); W.o.ca.textContent=eur(cm,2);
+    W.o.rest.textContent=eur(rest[m]); W.o.ti.textContent=eur(ti); W.o.res.textContent=eur(P*ro/100);
+  }
+};
+
+/* ---------- 23. couloir des taux de la BCE ---------- */
+IMPL.corridor={
+  presets:{j25:{f:2,c:2.4,L:60},neg:{f:-0.5,c:0.25,L:80},infl:{f:4,c:4.75,L:40}},
+  init:function(W){
+    W.root.querySelectorAll("[data-act]").forEach(function(b){ b.addEventListener("click",function(){ const v=W.v("L")+(b.dataset.act==="inj"?20:-20); W.k.L.value=Math.max(-100,Math.min(100,v)); draw(W); }); });
+  },
+  draw:function(W){
+    let f=W.v("f"), cc=W.v("c"); if(cc<f+0.05){ cc=f+0.05; W.k.c.value=cc; }
+    const L=W.v("L");
+    W.o.f.textContent=fr(f,2)+" %"; W.o.c.textContent=fr(cc,2)+" %"; W.o.L.textContent=(L>0?"+":"")+L;
+    const rate=function(l){ return f+(cc-f)/(1+Math.exp(l/18)); };
+    const t=rate(L), lo=Math.floor((f-0.5)*2)/2, hi=Math.ceil((cc+0.5)*2)/2;
+    const g=chart(W.c.cv,[-100,100],[lo,hi],{xt:[-100,-50,0,50,100],yt:lin(lo,hi,Math.min(6,Math.round((hi-lo)*2))).map(function(v){return Math.round(v*100)/100;}),yu:" %",xl:"liquidités (manque ← → excès)"});
+    const c=g.ctx;
+    c.save(); c.fillStyle=css("--soft"); c.globalAlpha=0.7; c.fillRect(g.X(-100),g.Y(cc),g.X(100)-g.X(-100),g.Y(f)-g.Y(cc)); c.restore();
+    curve(g,[-100,100],function(){return cc;},css("--neg"),2,[6,4]); curve(g,[-100,100],function(){return f;},css("--pos"),2,[6,4]);
+    c.font="11px "+css("--ui"); c.fillStyle=css("--neg"); c.textAlign="left"; c.fillText("plafond : prêt marginal",g.X(-98),g.Y(cc)-5);
+    c.fillStyle=css("--pos"); c.fillText("plancher : facilité de dépôt",g.X(-98),g.Y(f)+14);
+    curve(g,lin(-100,100,200),rate,css("--odd"),2.4);
+    c.fillStyle=css("--ink"); c.beginPath(); c.arc(g.X(L),g.Y(t),6,0,7); c.fill();
+    W.o.t.textContent=fr(t,2)+" %"; W.o.w.textContent=fr((cc-f)*100,0)+" pb";
+    const pos=(t-f)/(cc-f);
+    let v= pos<0.15?"Le taux colle au plancher : les banques ont trop de liquidités et peu de demande de crédit. Pour le faire remonter, la BCE retire des liquidités (vente de titres) ou relève le plancher.":
+           pos>0.85?"Le taux touche le plafond : les banques manquent de liquidités, la demande de crédit est forte. La BCE injecte des liquidités par l’open market pour le faire redescendre, ou laisse le taux élevé si elle veut freiner l’inflation.":
+           "Le taux est au milieu du couloir : la BCE pilote finement par l’open market.";
+    if(f<0) v+=" Avec un plancher négatif, les banques paient pour déposer leurs excédents à la BCE : c’est une incitation à prêter.";
+    W.o.verdict.innerHTML=v;
+  }
+};
+
+/* ---------- annexe 3 : écologie ---------- */
+const ECOLO=[
+  ["collapso",13,"Collapsologie","L’effondrement de la civilisation industrielle serait inévitable : ressources qui s’épuisent, climat, biodiversité, dépendances en chaîne. Il s’agit moins de l’empêcher que de s’y préparer (résilience locale). Le terme a été popularisé en 2015 par Pablo Servigne et Raphaël Stevens."],
+  ["decrois",37,"Décroissance","Il faut produire et consommer moins, surtout dans les pays riches, et réduire la consommation d’énergie, en choisissant ce qu’on réduit (sobriété). Elle conteste que la croissance du PIB puisse être rendue compatible avec les limites planétaires."],
+  ["dd",62,"Développement durable","Répondre aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs (rapport Brundtland, 1987). On garde la croissance, mais on la rend « verte » par la régulation et les accords internationaux (accord de Paris, 2015)."],
+  ["ecomod",84,"Écomodernisme","La technologie permettra le développement durable : énergies bas carbone dont le nucléaire, agriculture intensive pour libérer des terres, villes denses. Il s’agit de découpler l’activité économique de son impact sur l’environnement (manifeste écomoderniste, 2015)."]
+];
+IMPL.ecolo={
+  init:function(W){
+    W.sel="dd";
+    W.o.bar.innerHTML='<div class="axis"></div>'+ECOLO.map(function(e,i){ return '<button type="button" data-s="'+e[0]+'" class="'+(i%2?"lo":"")+'" style="left:'+e[1]+'%">'+e[2]+'</button>'; }).join("")+'<div class="ends"><span>− de croissance</span><span>+ de technologie</span></div>';
+    W.o.bar.addEventListener("click",function(e){ const b=e.target.closest("[data-s]"); if(b){ W.sel=b.dataset.s; IMPL.ecolo.draw(W); } });
+  },
+  draw:function(W){
+    const e=ECOLO.find(function(x){return x[0]===W.sel;});
+    W.o.bar.querySelectorAll("[data-s]").forEach(function(b){ b.setAttribute("aria-pressed",b.dataset.s===W.sel?"true":"false"); });
+    W.o.card.innerHTML="<h5>"+e[2]+"</h5><p>"+e[3]+"</p>";
+  }
+};
+
+/* ---------- annexe 6 : dynamique de la dette ---------- */
+IMPL.dette={
+  presets:{fr25:{d0:114,r:2.1,g:1.9,sp:-2.8},taux:{d0:114,r:4,g:1.9,sp:-2.8},crois:{d0:114,r:2.1,g:4,sp:-2.8},eq:{d0:114,r:2.1,g:1.9,sp:1}},
+  draw:function(W){
+    const d0=W.v("d0"), r=W.v("r"), g=W.v("g"), sp=W.v("sp");
+    W.o.d0.textContent=d0+" % du PIB"; W.o.r.textContent=fr(r,1)+" %"; W.o.g.textContent=fr(g,1)+" %"; W.o.sp.textContent=(sp>0?"+":"")+fr(sp,1).replace("-","−")+" %";
+    const D=[d0]; for(let t=1;t<=20;t++) D.push(D[t-1]*(1+r/100)/(1+g/100)-sp);
+    const spe=d0*(r-g)/(100+g);
+    const top=Math.max(130,Math.ceil(Math.max.apply(null,D)/20)*20), bot=Math.min(0,Math.floor(Math.min.apply(null,D)/20)*20);
+    const G=chart(W.c.cv,[0,20],[bot,top],{xt:[0,5,10,15,20],yt:lin(bot,top,Math.min(6,(top-bot)/20)).map(Math.round),yu:" %",xl:"années"});
+    const c=G.ctx;
+    curve(G,[0,20],function(){return 60;},css("--pos"),1.5,[5,4]); c.font="11px "+css("--ui"); c.fillStyle=css("--pos"); c.textAlign="right"; c.fillText("référence européenne 60 %",G.X(20)-4,G.Y(60)-5);
+    curve(G,lin(0,20,20),function(t){ return D[Math.round(t)]; },css("--even"),2.6);
+    W.o.d20.textContent=fr(D[20],0)+" % du PIB";
+    W.o.spe.textContent=(spe>0?"+":"")+fr(spe,1).replace("-","−")+" % du PIB";
+    W.o.int.textContent=fr(d0*r/100,1)+" % du PIB";
+    let v;
+    if(D[20]>d0+1) v='<span class="verdict-no">La dette augmente.</span> ';
+    else if(D[20]<d0-1) v='<span class="verdict-ok">La dette diminue.</span> ';
+    else v="La dette est à peu près stable. ";
+    const spS=(spe>0?"+":"")+fr(spe,1).replace("-","−")+" %";
+    v+= r>g?"Le taux payé dépasse la croissance : l’effet boule de neige pousse la dette vers le haut. Pour la stabiliser, il faut un excédent primaire d’au moins "+spS+" du PIB":
+             "La croissance dépasse le taux payé : elle érode d’elle-même le ratio. Un déficit primaire jusqu’à "+fr(-spe,1)+" % du PIB reste compatible avec une dette stable";
+    v+= sp>=spe?" ; ici le solde primaire est suffisant.":" ; ici le solde primaire est insuffisant.";
+    W.o.verdict.innerHTML=v;
   }
 };
 
@@ -2040,6 +2776,29 @@ FORM.push(
   ["taux OAT = taux Bund + spread ; 1 point de base = 0,01 point","Notes : 4,10 − 0,85 = 3,25 %."],
   ["surcoût annuel ≈ montant emprunté × spread","Les anciens emprunts gardent leur taux."]]}
 );
+FORM.push(
+ {g:"L'État en action", r:[
+  ["fonctions : affectation · redistribution · stabilisation","Redistribution par la fiscalité et les transferts sociaux."],
+  ["conjoncturelle = court terme, sur la demande ;  structurelle = long terme, sur le fonctionnement","Une même mesure se classe par son objectif et sa durée."],
+  ["LFI (vote fin N−1) → LFR (en N) → approbation des comptes (N+1)","Prévoir, ajuster, contrôler."],
+  ["solde général de l'État 2025 = 387,7 − 510,2 + … ≈ −124,2 Md€","Comptabilité budgétaire, État seul."],
+  ["déficit public = besoin de financement des APU ; 2025 : 152,5 / 2 991,1 ≈ 5,1 % du PIB","Comparé au seuil de 3 %."],
+  ["dette(t+1) = dette × (1 + r) / (1 + g) − solde primaire","r : taux payé, g : croissance en valeur, en % du PIB."],
+  ["solde primaire stabilisant = dette × (r − g) / (1 + g)","Si r > g, il faut un excédent primaire pour stabiliser."]]},
+ {g:"Marchés", r:[
+  ["CPP : atomicité · homogénéité · libre entrée et sortie · transparence · fluidité","Pureté (3) et perfection (2)."],
+  ["monopole : 1 vendeur ;  monopsone : 1 acheteur ;  oligopole : quelques vendeurs","Tableau croisé offre × demande, p. 24."],
+  ["politique de concurrence UE : antitrust · fusions · libéralisation · aides d'État","Quatre piliers, Commission européenne."]]},
+ {g:"Monnaie", r:[
+  ["fonctions : intermédiaire des échanges · unité de compte · réserve de valeur","Prix : taux d'intérêt (dedans), taux de change (dehors)."],
+  ["formes : divisionnaire (pièces) · fiduciaire (billets) · scripturale (comptes) · électronique","L'essentiel est scripturale."],
+  ["M1 = pièces + billets + dépôts à vue ;  M2 = M1 + livrets, dépôts ≤ 2 ans ;  M3 = M2 + titres monétaires","Du plus liquide au moins liquide."],
+  ["les crédits font les dépôts ; remboursement du capital = destruction","Les intérêts, eux, circulent."],
+  ["mensualité = P × i / (1 − (1 + i)^−n),  i = taux annuel / 12","Exemple du cours : ≈ 250 €, dont 17 € d'intérêts."],
+  ["plancher (dépôt) ≤ taux au jour le jour ≤ plafond (prêt marginal)","Couloir des taux de la BCE."],
+  ["outils : réserves obligatoires (1 % zone euro) · taux directeurs · open market","Objectif : inflation de 2 % à moyen terme."],
+  ["marché financier (> 7 ans) : primaire, secondaire ;  monétaire (< 7 ans) : interbancaire, TCN","Découpage du cours."]]}
+);
 (function(){
   const box=$("fList"); let h="";
   FORM.forEach(function(g){ h+='<div class="fgroup"><h3>'+g.g+'</h3>'; g.r.forEach(function(r){ h+='<div class="frow"><div class="fx">'+r[0]+'</div><div class="fd">'+r[1]+'</div></div>'; }); h+='</div>'; });
@@ -2128,6 +2887,32 @@ CARDS.push(
  ["x10","Annexe 7","Qu'est-ce qu'une killer acquisition ?","Le rachat d'une jeune entreprise pour supprimer un futur concurrent ; elle échappe au contrôle car les seuils de notification sont en chiffre d'affaires."]
 );
 let fcCur=null, fcFlipped=false;
+CARDS.push(
+ ["s1","État","Quelles sont les trois fonctions économiques de l'État ?","Affectation des ressources (impôts et budget), redistribution (fiscalité et transferts sociaux), stabilisation de la conjoncture."],
+ ["s2","État","Différence entre politique conjoncturelle et structurelle ?","Conjoncturelle : court terme, agit sur la demande pour corriger un déséquilibre passager. Structurelle : long terme, modifie le fonctionnement de l'économie."],
+ ["s3","État","Les trois principes du service public selon le cours ?","Satisfaction du public, égalité de traitement, répondre à toute la demande (et continuité, en droit)."],
+ ["s4","État","Les étapes de la loi de finances ?","Élaboration en N−1, vote de la LFI avant le 1er janvier, lois rectificatives en N, approbation des comptes en N+1."],
+ ["s5","État","Première recette fiscale nette de l'État en 2025 ?","La TVA, environ 98 Md€, devant l'impôt sur le revenu (environ 95 Md€)."],
+ ["s6","État","Premier poste de dépense du budget de l'État ?","Les dépenses de personnel, environ 156 Md€ en 2025."],
+ ["s7","État","Solde général de l'État et déficit public, est-ce pareil ?","Non. Le solde général ne couvre que l'État (−124 Md€ en 2025) ; le déficit public couvre toutes les administrations (−152,5 Md€, 5,1 % du PIB)."],
+ ["k1","Marchés","Les cinq hypothèses de la concurrence pure et parfaite ?","Atomicité, homogénéité du produit, libre entrée et sortie, transparence de l'information, fluidité de l'offre et de la demande."],
+ ["k2","Marchés","Monopole et monopsone ?","Monopole : un seul vendeur face à de nombreux acheteurs. Monopsone : un seul acheteur face à de nombreux vendeurs."],
+ ["k3","Marchés","Qu'est-ce que la concurrence monopolistique ?","De nombreux vendeurs de produits différenciés (marque, qualité, emplacement) : chacun a un petit pouvoir de monopole sur sa différence."],
+ ["k4","Marchés","Les quatre piliers de la politique de concurrence de l'UE ?","Antitrust, contrôle des fusions et acquisitions, libéralisation, contrôle des aides d'État."],
+ ["k5","Marchés","Qu'est-ce qu'un optimum de Pareto ?","Une situation où l'on ne peut améliorer la satisfaction de l'un sans détériorer celle d'un autre. Ce n'est pas un critère de justice."],
+ ["n1","Monnaie","Les trois fonctions de la monnaie ?","Intermédiaire des échanges, unité de compte, réserve de valeur."],
+ ["n2","Monnaie","Monnaie divisionnaire, fiduciaire, scripturale ?","Pièces, billets, argent sur les comptes bancaires."],
+ ["n3","Monnaie","Que signifie « les crédits font les dépôts » ?","En accordant un crédit, la banque crée un dépôt nouveau sur le compte de l'emprunteur : elle crée de la monnaie."],
+ ["n4","Monnaie","Que devient la monnaie quand un crédit est remboursé ?","La part de capital remboursée est détruite ; les intérêts sont un revenu de la banque et continuent de circuler."],
+ ["n5","Monnaie","Quel est l'objectif principal de la BCE ?","La stabilité des prix : une inflation de 2 % à moyen terme."],
+ ["n6","Monnaie","Les trois instruments de politique monétaire ?","Les réserves obligatoires, les taux d'intervention (taux directeurs), l'open market."],
+ ["n7","Monnaie","Qu'est-ce que le couloir des taux ?","Le taux au jour le jour reste entre le taux de la facilité de dépôt (plancher) et celui du prêt marginal (plafond), fixés par la BCE."],
+ ["n8","Monnaie","Marché primaire et secondaire ?","Primaire : émission de titres neufs, l'argent va à l'émetteur. Secondaire : revente de titres existants (Bourse)."],
+ ["n9","Monnaie","Qui accède au marché interbancaire ?","Seulement les banques et institutions financières, qui y échangent de la monnaie de banque centrale."],
+ ["a1","Annexes","Quatre approches de l'écologie ?","Collapsologie, décroissance, développement durable, écomodernisme : de moins de croissance à plus de technologie."],
+ ["a2","Annexes","Qu'est-ce que la spirale de l'endettement ?","Déficit → emprunt → dette → intérêts → déficit plus grand. Elle s'emballe quand le taux payé dépasse la croissance en valeur."],
+ ["a3","Annexes","Valeurs de référence européennes ?","Déficit public ≤ 3 % du PIB, dette publique ≤ 60 % du PIB."]
+);
 (function(){ const th=["Tous"].concat(CARDS.map(function(c){return c[1];}).filter(function(t,i,a){return a.indexOf(t)===i;})); $("fcTheme").innerHTML=th.map(function(t){return '<option>'+t+'</option>';}).join(""); $("fcTheme").addEventListener("change", function(){ fcCur=null; renderCard(); }); })();
 function pool(){ const t=$("fcTheme").value; return CARDS.filter(function(c){ return t==="Tous"||c[1]===t; }); }
 function weight(id){ const b=S.cards[id]; if (b===undefined) return 3; return [6,3,2][b]||0.5; }
@@ -2209,6 +2994,23 @@ EX.push(
  {id:"e19",axis:"Analyse des données",pts:1,unit:"Md€",ans:2.89,tol:0.01,
   q:"L'État emprunte 340 Md€ dans l'année à 4,10 %, alors que l'Allemagne emprunte à 3,25 %. Combien d'intérêts en plus paie-t-il chaque année sur cette seule émission ?",
   c:"<div class='fblock'>spread = 4,10 − 3,25 = 0,85 point = 85 pb\nsurcoût = 340 × 0,0085 = 2,89 Md€ par an</div><p>Et ce surcoût dure toute la vie de l'emprunt : avec un écart persistant, chaque nouvelle émission ajoute la sienne.</p>"}
+);
+EX.push(
+ {id:"e20",axis:"Analyse des données",pts:1,unit:"%",ans:5.1,tol:0.02,
+  q:"En 2025, le besoin de financement des administrations publiques est de 152,5 Md€ et le PIB de 2 991,1 Md€. Quel est le déficit public en % du PIB ?",
+  c:"<div class='fblock'>152,5 / 2 991,1 = 0,051  →  5,1 % du PIB</div><p>C'est 2,1 points au-dessus de la valeur de référence européenne de 3 %.</p>"},
+ {id:"e21",axis:"Analyse des données",pts:1,unit:"%",ans:76,tol:0.02,
+  q:"En 2025, les recettes totales du budget général de l'État sont de 387,7 Md€ et ses dépenses totales de 510,2 Md€. Quelle part des dépenses les recettes couvrent-elles, en % ?",
+  c:"<div class='fblock'>387,7 / 510,2 = 0,760  →  76 %</div><p>Environ un quart des dépenses de l'État est financé par l'emprunt.</p>"},
+ {id:"e22",axis:"Concepts et pensée économique",pts:1.5,unit:"€",ans:251.8,tol:0.01,
+  q:"Une banque prête 6 800 € à 3 % par an, remboursables en 28 mensualités constantes. Quelle est la mensualité ? (i = 3 % / 12)",
+  c:"<div class='fblock'>i = 0,03 / 12 = 0,0025\nmensualité = 6 800 × 0,0025 / (1 − 1,0025^−28)\n= 17 / (1 − 0,9325) = 17 / 0,0675 ≈ 251,8 €</div><p>La première mensualité contient 6 800 × 0,0025 = 17 € d'intérêts et 234,8 € de capital : c'est à peu près l'exemple de ton cours (250 € dont 17 € d'intérêts). Ces 234,8 € de monnaie sont détruits.</p>"},
+ {id:"e23",axis:"Analyse des données",pts:1.5,unit:"%",ans:117,tol:0.005,
+  q:"Une dette publique vaut 114 % du PIB. Le taux moyen payé est de 2,1 %, la croissance du PIB en valeur de 1,9 %, le déficit primaire de 2,8 % du PIB. Quelle est la dette l'année suivante, en % du PIB ?",
+  c:"<div class='fblock'>dette(t+1) = dette × (1 + r) / (1 + g) − solde primaire\n= 114 × 1,021 / 1,019 − (−2,8)\n= 114,2 + 2,8 = 117,0 % du PIB</div><p>Erreur fréquente : s'arrêter à 114,2 %, c'est-à-dire l'effet boule de neige seul. Le déficit primaire s'ajoute (soustraire un solde négatif). Ici, presque toute la hausse vient du déficit primaire, car r et g sont proches.</p>"},
+ {id:"e24",axis:"Concepts et pensée économique",pts:1,unit:"pb",ans:40,tol:0,
+  q:"La BCE fixe la facilité de dépôt à 2,00 % et le prêt marginal à 2,40 %. Quelle est la largeur du couloir, en points de base ?",
+  c:"<div class='fblock'>2,40 − 2,00 = 0,40 point = 40 pb</div><p>Le taux au jour le jour ne peut pas sortir de cet intervalle : aucune banque ne prête sous le taux que lui paie la BCE, aucune n'emprunte au-dessus de celui auquel la BCE prête.</p>"}
 );
 const GF={full:1,half:0.5,zero:0};
 const EXTOT=EX.reduce(function(s,e){return s+e.pts;},0);
