@@ -293,7 +293,7 @@ input.txt{font-family:var(--mono);font-size:.95rem;background:var(--surface);col
   <div class="chrono" aria-label="Chronologie du cours">
     <button type="button" data-goto="concepts#chap1"><span class="k">Chapitre 1 · blocs 1 à 10</span><b>Les fondements</b><span class="k">Rareté, pensée économique, acteurs, PIB et croissance</span></button>
     <button type="button" data-goto="concepts#chap2"><span class="k">Chapitre 2 · blocs 11 à 17</span><b>Les acteurs en détail</b><span class="k">Ménages, entreprise, investissement, demande, État</span></button>
-    <button type="button" data-goto="concepts#chap3"><span class="k">Chapitre 3 · blocs 18 à 24</span><b>L'État, les marchés, la monnaie</b><span class="k">Budget, structures de marché, création monétaire, BCE</span></button>
+    <button type="button" data-goto="concepts#chap3"><span class="k">Chapitre 3 · blocs 18 à 26</span><b>L'État, les marchés, la monnaie</b><span class="k">Budget, marchés, monnaie, BCE, Bourse, change</span></button>
     <button type="button" class="ann" data-goto="annexes"><span class="k">Annexes 2 à 6 · semestre européen</span><b>Inflation, écologie, dette</b><span class="k">Transdev, OAT, spirale de l'endettement</span></button>
     <button type="button" class="ann" data-goto="annexes#annexe-7"><span class="k">Annexe 7 · oral du 16 novembre 2026</span><b>La concurrence</b><span class="k">Ententes, sanctions et limites</span></button>
     <button type="button" class="ann" data-goto="sujets"><span class="k">Avant le DS</span><b>Sujets type DS</b><span class="k">4 sujets complets et une banque de questions</span></button>
@@ -319,8 +319,8 @@ input.txt{font-family:var(--mono);font-size:.95rem;background:var(--surface);col
 
 <section class="panel active" id="concepts"><div class="wrap">
   <h2>Concepts</h2>
-  <p class="lead">Vingt-quatre blocs dans l'ordre de ton cours : la rareté, les écoles de pensée, les acteurs, la valeur ajoutée, le PIB et la croissance (blocs 1 à 10) ; les ménages, l'entreprise, l'investissement, le PIB par la demande et l'État (11 à 17) ; puis l'État en action, les structures de marché, la monnaie, sa création et la politique de la BCE (18 à 24). L'outil interactif est toujours visible sous le 🎯 Pourquoi ; l'analogie, la version ingénieur et les questions restent repliées.</p>
-  <div class="progress-line"><span id="seenCount">0 / 24 concepts revus</span><div class="bar"><i id="seenBar"></i></div></div>
+  <p class="lead">Vingt-six blocs dans l'ordre de ton cours : la rareté, les écoles de pensée, les acteurs, la valeur ajoutée, le PIB et la croissance (blocs 1 à 10) ; les ménages, l'entreprise, l'investissement, le PIB par la demande et l'État (11 à 17) ; puis l'État en action, les structures de marché, la monnaie, sa création et la politique de la BCE, la Bourse et le change (18 à 26). L'outil interactif est toujours visible sous le 🎯 Pourquoi ; l'analogie, la version ingénieur et les questions restent repliées.</p>
+  <div class="progress-line"><span id="seenCount">0 / 26 concepts revus</span><div class="bar"><i id="seenBar"></i></div></div>
 
 <div class="chap" id="chap1"><span class="k">Chapitre 1</span><h3>Les fondements : rareté, pensée économique, PIB et croissance</h3><p>Blocs 1 à 10 : pourquoi l'économie existe, comment les écoles de pensée y répondent, et comment on mesure la richesse produite.</p></div>
 
@@ -1075,7 +1075,7 @@ surcoût annuel d'une émission ≈ montant emprunté × spread
   <label class="seen"><input type="checkbox"> Concept revu</label>
 </article>
 
-<div class="chap" id="chap3"><span class="k">Chapitre 3</span><h3>L'État en action, les marchés et la monnaie</h3><p>Blocs 18 à 24, pages 15 à 26 du polycopié : ce que fait l'État et comment il se finance, comment les marchés sont structurés, puis la monnaie, sa création et la politique de la BCE.</p></div>
+<div class="chap" id="chap3"><span class="k">Chapitre 3</span><h3>L'État en action, les marchés et la monnaie</h3><p>Blocs 18 à 26, pages 15 à 27 du polycopié : ce que fait l'État et comment il se finance, comment les marchés sont structurés, puis la monnaie, sa création, la politique de la BCE, la Bourse et le change.</p></div>
 
 <!-- 18 ETAT PRODUCTEUR ET FONCTIONS -->
 <article class="concept" data-id="c18">
@@ -1394,6 +1394,100 @@ court terme (< 7 ans) → marché monétaire : interbancaire (banques) · TCN (t
   <label class="seen"><input type="checkbox"> Concept revu</label>
 </article>
 
+<!-- 25 BOURSE -->
+<article class="concept" data-id="c25">
+  <h3><span class="n">25</span>Les valeurs mobilières et la Bourse</h3>
+  <div class="why prose"><span class="part-t">🎯 Pourquoi</span><p>Ton cours le dit simplement : la Bourse permet à une entreprise d'obtenir de l'argent en dehors du système bancaire. Elle a le choix entre emprunter (obligation) et ouvrir son capital (action), et la Bourse classe ensuite ses titres selon sa taille. Savoir ce que l'on achète, et pourquoi une petite valeur est plus risquée qu'une grande, est la base de toute question sur les marchés financiers.</p></div>
+  <div class="wg">
+    <h4>🔬 Dans quel compartiment est cotée l'entreprise ?</h4>
+    <p class="hint">Fais varier la capitalisation boursière (nombre d'actions × cours). L'outil donne le compartiment d'Euronext selon le tableau de la page 27 de ton polycopié.</p>
+    <div class="controls"><div class="ctl" style="grid-column:1/-1"><label>Capitalisation boursière <span id="bxCapV"></span></label><input type="range" id="bxCap" min="0" max="100" step="1" value="55"></div></div>
+    <div class="card2" id="bxOut"></div>
+  </div>
+  <details class="fold"><summary>🧒 L'analogie</summary><div class="body prose">
+    <p>Pour financer une pizzeria, tu peux demander à un ami de te prêter 1 000 € que tu lui rendras avec un petit supplément : c'est une obligation, il reste ton créancier. Tu peux aussi lui donner un quart de la pizzeria : c'est une action, il devient associé, touche un quart des bénéfices s'il y en a, et perd sa mise si la pizzeria ferme. Plus la pizzeria est petite et récente, plus le pari est risqué.</p>
+  </div></details>
+  <details class="fold"><summary>🎓 Version ingénieur</summary><div class="body prose">
+    <div class="def"><b>Valeurs mobilières</b>Titres négociables émis par des sociétés ou des États, qui donnent un droit identique par catégorie : actions, obligations, parts de produits collectifs.</div>
+    <div class="def"><b>Action</b>Titre de propriété sur une part du capital d'une société. Il donne un droit de vote en assemblée générale, un dividende variable (s'il y a un bénéfice distribué), et le risque de tout perdre en cas de faillite.</div>
+    <div class="def"><b>Obligation</b>Titre de créance : un prêt à un émetteur (État, entreprise) qui promet de rembourser le capital à l'échéance et de verser un intérêt, le coupon. L'OAT du bloc 17 en est une.</div>
+    <div class="def"><b>Plus-value</b>Gain réalisé en revendant un titre plus cher qu'on ne l'a acheté : prix de vente − prix d'achat. Négative, c'est une moins-value.</div>
+    <div class="def"><b>Produits collectifs (OPC)</b>Portefeuilles de titres gérés par des professionnels, dans lesquels on achète une part. SICAV : société dont l'épargnant devient actionnaire. FCP (fonds commun de placement) : copropriété de titres, sans personnalité juridique, dont l'épargnant détient des parts.</div>
+    <div class="def"><b>Capitalisation boursière</b>Valeur d'une société en Bourse : nombre d'actions × cours de l'action.</div>
+    <div class="def"><b>Blue chips</b>Les plus grosses valeurs de la cote, réputées solides et très échangées.</div>
+    <p>Le marché secondaire (les Bourses de valeurs) se découpe selon la taille, d'après ton polycopié :</p>
+    <div class="ttwrap"><table class="gtable"><thead><tr><th>Marché</th><th>Qui y est coté</th><th>Condition</th></tr></thead><tbody>
+      <tr><td>Euronext, compartiment A</td><td>Blue chips, capitalisation supérieure à 1 Md€</td><td>Au moins 25 % des actions ouvertes au public</td></tr>
+      <tr><td>Euronext, compartiment B</td><td>Valeurs moyennes, entre 150 M€ et 1 Md€</td><td>Au moins 25 % des actions ouvertes au public</td></tr>
+      <tr><td>Euronext, compartiment C</td><td>Petites valeurs, moins de 150 M€</td><td>Au moins 25 % des actions ouvertes au public</td></tr>
+      <tr><td>Alternext</td><td>PME en croissance (tes notes : « le marché de la tech »)</td><td>Admission plus souple, mais exigences de transparence financière</td></tr>
+      <tr><td>Marché libre</td><td>Toutes sociétés</td><td>Aucune condition</td></tr>
+    </tbody></table></div>
+    <div class="trap"><b>À savoir en plus de tes notes</b>Depuis 2017, Alternext s'appelle Euronext Growth et le Marché libre Euronext Access. Les anciens noms restent ceux de ton polycopié : utilise-les en copie, en citant éventuellement les nouveaux.</div>
+    <p>Plus une valeur est petite, plus elle est risquée : ses résultats dépendent de peu de produits ou de clients, elle a moins de réserves pour traverser une crise, et ses titres s'échangent peu, donc son cours peut bouger fortement et elle est plus difficile à revendre.</p>
+    <p>Le polycopié annonce ensuite trois points dont il ne donne que les titres. Voici l'essentiel :</p>
+    <div class="def"><b>Intervenants</b>Les émetteurs (entreprises, États), les investisseurs (particuliers et institutionnels : assureurs, fonds, banques), les intermédiaires qui transmettent les ordres, l'entreprise de marché (Euronext), et le régulateur, l'Autorité des marchés financiers (AMF).</div>
+    <div class="def"><b>Indice boursier</b>Moyenne pondérée des cours d'un panier d'actions, qui résume l'évolution d'un marché : le CAC 40 suit les 40 principales valeurs de Paris, le SBF 120 en suit 120.</div>
+    <p><b>Ce qui fait bouger la Bourse :</b> les résultats des entreprises et surtout leurs anticipations, les taux d'intérêt (quand ils montent, les obligations deviennent plus attractives et les profits futurs valent moins, comme pour la VAN du bloc 14), la conjoncture, et les événements politiques ou géopolitiques.</p>
+    <p><b>Côté court terme</b>, tes notes complètent le bloc 24 sur les titres de créances négociables (TCN). Les demandeurs de fonds sont les États, les entreprises et les banques ; les offreurs sont les mêmes acteurs plus les particuliers. Chacun émet son titre :</p>
+    <div class="fblock">entreprise → billet de trésorerie      banque → certificat de dépôt      État → bon du Trésor
+même mécanisme : un titre émis, acheté par un investisseur, puis revendable sur le marché des TCN
+exemple des notes : billet de trésorerie à 6 % sur 5 ans</div>
+    <div class="trap"><b>À vérifier dans tes notes</b>1) En France, le montant unitaire minimal d'un TCN est de 150 000 €, pas d'environ 10 000 €. 2) Un billet de trésorerie dure en principe au plus un an ; au-delà, on parle de titre à moyen terme (les deux sont rebaptisés NEU CP et NEU MTN depuis 2016). 3) Les bons du Trésor (BTF) durent moins d'un an ; les anciens bons à 2 à 5 ans (BTAN) ne sont plus émis depuis 2013, l'État emprunte au-delà par des OAT. Garde les chiffres de ton cours s'il les donne ainsi.</div>
+  </div></details>
+  <details class="fold"><summary>✅ Questions de vérification</summary><div class="body">
+    <div class="q"><p>Pourquoi un épargnant qui achète une obligation prend-il moins de risque qu'un actionnaire de la même entreprise ? Que gagne l'actionnaire en échange ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Le créancier a droit à un coupon fixé et au remboursement, et il passe avant les actionnaires en cas de faillite. L'actionnaire n'a droit qu'à ce qui reste : dividende incertain, risque de tout perdre. En échange, il possède une part de l'entreprise, vote, et profite sans plafond de sa réussite (dividendes et plus-values).</div></details></div>
+    <div class="q"><p>Pourquoi une entreprise accepte-t-elle les contraintes de la Bourse (transparence, 25 % du capital au public) plutôt que d'emprunter à sa banque ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Elle accède à des montants que les banques ne prêteraient pas, sans s'endetter si elle émet des actions, et elle diversifie ses financeurs. La cotation donne aussi un prix à ses titres et de la notoriété. Le prix à payer : partager le pouvoir et les bénéfices, et publier ses comptes.</div></details></div>
+    <div class="q"><p>Pourquoi un fonds (SICAV ou FCP) convient-il mieux à un petit épargnant que l'achat direct de quelques actions ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Avec une petite somme, il ne peut acheter que quelques titres : si l'une des entreprises s'effondre, il perd beaucoup. Le fonds mutualise l'épargne de nombreux porteurs et répartit le risque sur des dizaines de titres, géré par des professionnels, en échange de frais.</div></details></div>
+  </div></details>
+  <label class="seen"><input type="checkbox"> Concept revu</label>
+</article>
+
+<!-- 26 CHANGE -->
+<article class="concept" data-id="c26">
+  <h3><span class="n">26</span>Le taux de change</h3>
+  <div class="why prose"><span class="part-t">🎯 Pourquoi</span><p>Le bloc 21 a défini le taux de change comme le prix d'une monnaie dans une autre. Quand l'euro monte face au dollar, tout ce que la zone euro importe devient moins cher, et tout ce qu'elle exporte devient plus cher pour les étrangers. Le change agit donc à la fois sur l'inflation et sur la compétitivité : c'est le lien entre ce bloc et l'annexe 9.</p></div>
+  <div class="wg">
+    <h4>🔬 Fais monter ou baisser l'euro face au dollar</h4>
+    <p class="hint">Départ : 1 € = 1,03 $ (début 2025, ordre de grandeur). Un baril vendu 70 $ et une machine française vendue 100 000 €. Les prix dans leur monnaie d'origine ne changent pas : seul le taux de change bouge.</p>
+    <div class="presets"><button class="btn" type="button" data-fx="0">Départ</button><button class="btn" type="button" data-fx="14">Euro +14 % (tes notes)</button><button class="btn" type="button" data-fx="-10">Euro −10 %</button></div>
+    <div class="controls"><div class="ctl" style="grid-column:1/-1"><label>Variation de l'euro face au dollar <span id="fxV"></span></label><input type="range" id="fxR" min="-20" max="25" step="1" value="0"></div></div>
+    <div class="readout"><span>1 € = <b id="fxRate"></b></span><span>Baril de 70 $ payé en euros : <b id="fxOil"></b></span><span>Machine de 100 000 € payée en dollars : <b id="fxMac"></b></span></div>
+    <div class="readout" id="fxVerdict"></div>
+  </div>
+  <details class="fold"><summary>🧒 L'analogie</summary><div class="body prose">
+    <p>Tu pars aux États-Unis. Si l'euro s'est renforcé, chaque billet de 20 € te donne plus de dollars : ton hamburger te coûte moins cher. Mais pour un Américain qui vient en France, c'est l'inverse : ses dollars valent moins d'euros, et ton restaurant lui paraît plus cher. Il viendra peut-être moins souvent.</p>
+  </div></details>
+  <details class="fold"><summary>🎓 Version ingénieur</summary><div class="body prose">
+    <div class="def"><b>Taux de change</b>Prix d'une monnaie exprimé dans une autre : 1 € = 1,17 $ signifie qu'il faut 1,17 dollar pour obtenir un euro. L'euro est en change flottant : ce prix se fixe chaque jour sur le marché des changes, par l'offre et la demande de chaque monnaie.</div>
+    <div class="def"><b>Appréciation et dépréciation</b>Une monnaie s'apprécie quand elle vaut plus de devises étrangères qu'avant, et se déprécie dans le cas inverse. Quand c'est un État qui modifie un taux fixe, on parle de réévaluation et de dévaluation.</div>
+    <div class="def"><b>Balance des paiements</b>Document qui recense tous les échanges d'un pays avec le reste du monde sur une période : biens et services, revenus, et mouvements de capitaux (investissements, placements).</div>
+    <p>Le polycopié (p. 27) commence la liste des déterminants du taux de change par le solde de la balance des paiements ; la suite de la page n'est pas dans ton envoi. Les déterminants habituellement retenus :</p>
+    <div class="fblock">1) solde de la balance des paiements : un excédent (on exporte plus qu'on importe, des capitaux entrent)
+   → les étrangers demandent des euros pour payer → l'euro s'apprécie
+2) taux d'intérêt : des taux plus élevés dans la zone euro attirent les placements → l'euro s'apprécie
+3) inflation : une monnaie dont les prix montent vite perd du pouvoir d'achat → elle se déprécie
+4) anticipations et confiance : les opérateurs achètent la monnaie qu'ils croient appelée à monter</div>
+    <div class="fblock">euro qui s'apprécie : importations moins chères → inflation importée en baisse
+                       exportations plus chères pour les étrangers → compétitivité-prix en baisse
+euro qui se déprécie : l'inverse</div>
+    <div class="def"><b>Inflation importée</b>Part de l'inflation qui vient de la hausse du prix des produits importés (énergie, matières premières), en particulier quand la monnaie nationale se déprécie.</div>
+    <div class="def"><b>Compétitivité-prix</b>Capacité à vendre grâce à des prix plus bas que les concurrents, une fois convertis dans la monnaie de l'acheteur. Elle dépend des coûts de production et du taux de change.</div>
+    <p>Ton polycopié (p. 26) donnait parmi les objectifs de la BCE de suivre le cours de l'euro : elle ne fixe pas le taux de change, mais en tient compte, parce qu'il pèse sur l'inflation qu'elle doit contenir.</p>
+  </div></details>
+  <details class="fold"><summary>✅ Questions de vérification</summary><div class="body">
+    <div class="q"><p>Un euro fort est-il une bonne nouvelle pour la France ? Pour qui l'est-il, et pour qui ne l'est-il pas ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Pour les consommateurs et les entreprises qui importent (énergie, composants), c'est une bonne nouvelle : les prix baissent. Pour les exportateurs (Airbus, luxe, vins) et le tourisme, c'est une mauvaise nouvelle : leurs prix augmentent pour les clients étrangers. Le solde dépend de la structure de l'économie ; la France importe toute son énergie et exporte beaucoup hors zone euro.</div></details></div>
+    <div class="q"><p>La BCE baisse ses taux alors que la Fed garde les siens. Que devrait-il arriver à l'euro, et pourquoi la BCE doit-elle en tenir compte ?</p>
+      <details><summary>Éléments de réponse</summary><div class="ans">Les placements en euros rapportent relativement moins : des capitaux partent vers le dollar, l'euro se déprécie. Les importations renchérissent, ce qui fait remonter l'inflation : la baisse de taux est en partie compensée par l'inflation importée. Le change est un canal de transmission de la politique monétaire.</div></details></div>
+  </div></details>
+  <label class="seen"><input type="checkbox"> Concept revu</label>
+</article>
+
+
 </div></section>
 <section class="panel" id="formules"><div class="wrap">
   <h2>Formules</h2>
@@ -1436,6 +1530,8 @@ court terme (< 7 ans) → marché monétaire : interbancaire (banques) · TCN (t
     <button type="button" class="aitem" data-goto="annexes#annexe-5"><span class="k">Annexe 5</span><b>La dette publique et les OAT</b><span class="k">AFT, coupon, charge d'intérêts</span></button>
     <button type="button" class="aitem" data-goto="annexes#annexe-6"><span class="k">Annexe 6</span><b>Marges de manœuvre et spirale de la dette</b><span class="k">Effet boule de neige, notation</span></button>
     <button type="button" class="aitem" data-goto="annexes#annexe-se"><span class="k">Annexe</span><b>Le semestre européen</b><span class="k">3 % et 60 %, recommandations</span></button>
+    <button type="button" class="aitem" data-goto="annexes#annexe-9"><span class="k">Annexe 9</span><b>La politique monétaire face à l'inflation</b><span class="k">Surchauffe, stagflation, euro fort</span></button>
+    <button type="button" class="aitem" data-goto="annexes#annexe-10"><span class="k">Annexe 10</span><b>Les rhino bonds</b><span class="k">Obligation à impact, Banque mondiale</span></button>
     <button type="button" class="aitem on" data-goto="annexes#annexe-7"><span class="k">Annexe 7 · oral du 16 novembre 2026</span><b>La concurrence : ententes, sanctions et limites</b><span class="k">3 articles des Echos</span></button>
   </div>
 
@@ -1575,6 +1671,54 @@ France 2025 : déficit ≈ 5,1 % du PIB (bloc 19) · dette au-delà de 110 % (gr
   </article>
 </div>
 <!-- ===================== FIN ANNEXES 2 A 6 ===================== -->
+
+
+<!-- ===================== ANNEXES 9 ET 10 ===================== -->
+<div id="annexe-9">
+  <div class="chap"><span class="k">Annexe 9</span><h3>La politique monétaire face à l'inflation</h3><p>D'après tes notes. À relier aux blocs 23 et 26 et à l'annexe 2.</p></div>
+  <article class="acard">
+    <h3><span class="n">9</span>Ni trop haut, ni trop bas : le dosage des taux</h3>
+    <div class="prose">
+      <div class="def"><b>Politique monétaire</b>Ensemble des décisions de la banque centrale pour agir sur les conditions monétaires et financières, dans le but de stabiliser les prix.</div>
+      <p><b>Les enjeux, d'après tes notes :</b> pour les ménages, l'inflation et donc le pouvoir d'achat ; pour les entreprises, l'investissement (FBCF) et les embauches ; pour l'État et les marchés, le coût de la dette.</p>
+      <div class="fblock">taux trop bas  → ravive l'inflation
+taux trop hauts → accentue le ralentissement
+maintenir un taux n'est pas une absence de décision : on attend de nouvelles données
+le risque le plus dangereux : une inflation qui persiste avec une activité trop faible</div>
+      <div class="def"><b>Stagflation</b>Ralentissement de la croissance conjugué à une poussée inflationniste. C'est le cas le plus difficile pour une banque centrale : monter les taux aggrave la stagnation, les baisser entretient l'inflation. Les années 1970 en sont l'exemple (bloc 4).</div>
+      <div class="def"><b>Surchauffe</b>Situation où la demande croît plus vite que la capacité de production réelle de l'économie : les entreprises ne peuvent pas suivre, les prix montent, et l'inflation devient durable. La banque centrale relève alors son taux directeur pour réduire la demande.</div>
+      <div class="def"><b>Déflation</b>Baisse générale et durable des prix. Les ménages reportent leurs achats en attendant des prix plus bas, les dettes pèsent plus lourd, et l'activité se paralyse (annexe 2).</div>
+      <p><b>Le rôle du change :</b> d'après tes notes, l'euro a pris environ 14 % depuis 2025. Les importations deviennent moins chères, ce qui fait baisser l'inflation ; poussé trop loin, cela rapproche du risque de déflation. Et la zone euro exporte moins, parce que ses produits deviennent trop chers pour les étrangers. Le taux de change agit donc sur l'inflation importée et sur la compétitivité (bloc 26).</p>
+      <div class="trap"><b>À préciser</b>Tes notes ne disent pas face à quelle monnaie : il s'agit en principe du dollar (environ 1,03 $ pour 1 € début 2025, autour de 1,17 $ à l'été 2025). Vérifie le chiffre et la période dans l'article de l'annexe.</div>
+      <div class="q"><p>Pourquoi la stagflation est-elle plus dangereuse pour une banque centrale qu'une simple surchauffe ?</p>
+        <details><summary>Éléments de réponse</summary><div class="ans">En surchauffe, le remède est clair : monter les taux réduit la demande, et donc l'inflation, sans casser une activité déjà forte. En stagflation, l'inflation vient souvent d'un choc sur les coûts (énergie) : monter les taux ne fait pas baisser le prix du pétrole mais affaiblit encore l'activité. Les deux objectifs, prix et croissance, exigent des remèdes opposés.</div></details></div>
+      <div class="q"><p>Un euro qui monte fait le travail de la BCE à sa place. Dans quel sens, et jusqu'où ?</p>
+        <details><summary>Éléments de réponse</summary><div class="ans">Il fait baisser l'inflation importée, comme le ferait une hausse des taux, et pèse sur les exportations, donc sur la demande. La BCE peut alors garder ses taux plus bas. Mais au-delà d'un certain point, il étouffe les exportateurs et rapproche de la déflation : la BCE n'a pas d'objectif de change, mais elle ne peut pas l'ignorer.</div></details></div>
+    </div>
+  </article>
+</div>
+
+<div id="annexe-10">
+  <div class="chap"><span class="k">Annexe 10</span><h3>Les « rhino bonds »</h3><p>D'après tes notes, complétées par les communiqués de la Banque mondiale (mars 2022).</p></div>
+  <article class="acard">
+    <h3><span class="n">10</span>Une obligation dont le rendement dépend des rhinocéros</h3>
+    <div class="prose">
+      <div class="def"><b>Obligation</b>Prêt à un émetteur qui promet de rembourser le capital, plus des intérêts (bloc 25).</div>
+      <div class="def"><b>Action</b>Part d'une entreprise : son détenteur est propriétaire d'une partie de l'entreprise (bloc 25).</div>
+      <div class="def"><b>Obligation à impact (« rhino bond »)</b>Obligation dont le rendement dépend d'un résultat mesurable autre que financier. Le Wildlife Conservation Bond, émis par la Banque mondiale en mars 2022, est le premier du genre pour une espèce : il finance la protection du rhinocéros noir dans deux réserves d'Afrique du Sud, le parc national des éléphants d'Addo et la réserve de Great Fish River.</div>
+      <div class="fblock">montant levé : 150 millions de dollars · durée : 5 ans · émetteur : Banque mondiale (BIRD)
+pas de coupon versé aux investisseurs : l'équivalent (environ 10 millions de dollars) va aux deux réserves
+à l'échéance : remboursement du capital + une prime de réussite d'autant plus élevée
+que la population de rhinocéros noirs a augmenté</div>
+      <p>Tes notes disent que « le coupon est conservé dans 2 réserves » : plus précisément, le coupon n'est pas payé aux investisseurs mais versé aux deux réserves pour financer la protection. L'investisseur renonce à un revenu sûr contre une prime incertaine, qui dépend du nombre de rhinocéros.</p>
+      <div class="trap"><b>Notes incomplètes</b>Ta page s'arrête au milieu d'une phrase (« plus il y a de croissance de rhinos, plus… »). Elle devait se terminer par : plus la prime versée aux investisseurs est élevée. Vérifie la suite dans ton cours.</div>
+      <div class="q"><p>Pourquoi un investisseur accepte-t-il de renoncer à ses coupons ? Qu'est-ce que cela dit de ce qu'il cherche ?</p>
+        <details><summary>Éléments de réponse</summary><div class="ans">Son capital est très sûr (la Banque mondiale est notée AAA) et il peut gagner une prime si l'objectif est atteint. Il accepte un rendement attendu plus faible qu'une obligation classique en échange d'un impact environnemental mesurable : il ne maximise pas seulement le gain financier, ce qui nuance l'homo œconomicus du bloc 5.</div></details></div>
+      <div class="q"><p>Quel est l'intérêt pour l'Afrique du Sud de passer par une obligation de la Banque mondiale plutôt que d'emprunter elle-même ?</p>
+        <details><summary>Éléments de réponse</summary><div class="ans">Elle obtient des fonds pour la protection sans alourdir sa propre dette publique, puisque c'est la Banque mondiale qui émet et rembourse. Le paiement au résultat oblige aussi à mesurer l'efficacité des actions de protection.</div></details></div>
+    </div>
+  </article>
+</div>
 
 <!-- ===================== ANNEXE 7 ===================== -->
 <div id="annexe-7">
@@ -1774,7 +1918,7 @@ dissuasion si : coût attendu > gain annuel × durée de l'entente</div>
 
 <section class="panel" id="sujets"><div class="wrap">
   <h2>Sujets type DS</h2>
-  <p class="lead">Quatre sujets au format des annales de Mme Henriot (2019 à 2024), plus une banque de questions de cours. Chaque question en englobe plusieurs, sans calcul. Compose en 1h30 à 2h, à la main, et garde 5 minutes pour relire l'orthographe (2 points). Les éléments de corrigé restent repliés : ce sont des plans attendus, pas des copies rédigées.</p>
+  <p class="lead">Cinq sujets au format des annales de Mme Henriot (2019 à 2024), plus une banque de questions de cours. Chaque question en englobe plusieurs, sans calcul. Compose en 1h30 à 2h, à la main, et garde 5 minutes pour relire l'orthographe (2 points). Les éléments de corrigé restent repliés : ce sont des plans attendus, pas des copies rédigées.</p>
 
   <div class="trap"><b>Le piège du moment : « récession »</b>Selon l'Insee (30 octobre 2026), le PIB a reculé de 0,2 % au 1er trimestre 2026, stagné au 2e (0,0 %) puis reculé de 0,1 % au 3e. Il n'y a pas eu deux trimestres de baisse consécutifs : la France n'est donc pas en récession au sens technique, mais en quasi-stagnation. Si le sujet emploie le mot, donne la définition, les chiffres, puis nuance. Cette nuance rapporte des points ; l'erreur inverse en coûte.</div>
 
@@ -1785,6 +1929,8 @@ dissuasion si : coût attendu > gain annuel × durée de l'entente</div>
     <tr><td>Investissement</td><td>avril 2022, nov. 2022, 2024</td><td>Blocs 14 et 15</td></tr>
     <tr><td>Pouvoir d'achat, inflation, consommateur</td><td>avril 2022, nov. 2022, 2024</td><td>Bloc 11, annexe 2</td></tr>
     <tr><td>Croissance, PIB, contributions</td><td>2021</td><td>Blocs 8 à 10, 15</td></tr>
+    <tr><td>Marchés financiers, titres, augmentation de capital</td><td>2019, avril 2022</td><td>Blocs 24 et 25, annexe 10</td></tr>
+    <tr><td>Change, politique monétaire face à l'inflation</td><td>nouveau dans ton cours</td><td>Bloc 26, annexe 9</td></tr>
   </tbody></table></div>
 
 <!-- SUJET 1 -->
@@ -1964,6 +2110,41 @@ dissuasion si : coût attendu > gain annuel × durée de l'entente</div>
   <label class="seen"><input type="checkbox"> Sujet fait</label>
 </article>
 
+
+<!-- SUJET 5 -->
+<article class="concept ds" data-id="ds6">
+  <span class="focus-tag">Nouveau · dernier cours</span>
+  <h3><span class="n">Sujet 5</span>Taux, change et marchés financiers face à l'inflation</h3>
+  <div class="prose">
+    <p><span class="part-t">Questions de cours (6 points)</span></p>
+    <p>1. Qu'est-ce qu'une valeur mobilière ? Distinguez une action d'une obligation : quels droits donnent-elles, quels risques font-elles courir, et pourquoi une entreprise choisit-elle l'une ou l'autre pour se financer ?</p>
+    <p>2. Qu'est-ce que le taux de change ? Quels en sont les déterminants, et quelles sont les conséquences d'une appréciation de l'euro sur l'économie française ?</p>
+  </div>
+  <details class="fold"><summary>Éléments de corrigé · cours</summary><div class="body prose">
+    <p><b>Q1.</b> Titre négociable : action (titre de propriété, vote, dividende variable, plus-value, risque de perte totale) ; obligation (titre de créance, coupon, remboursement, priorité en cas de faillite) ; produits collectifs (SICAV, FCP). Choix : l'action finance sans dette mais dilue le pouvoir ; l'obligation préserve le capital mais alourdit la dette et les charges d'intérêts. La Bourse permet de se financer hors du système bancaire ; compartiments d'Euronext selon la taille ; plus une valeur est petite, plus elle est risquée.</p>
+    <p><b>Q2.</b> Prix d'une monnaie dans une autre, fixé sur le marché des changes (change flottant). Déterminants : balance des paiements, taux d'intérêt, inflation, anticipations. Appréciation : importations moins chères (inflation importée en baisse, pouvoir d'achat), exportations plus chères (compétitivité-prix et tourisme en baisse). Exemple de l'annexe 9 : euro en hausse d'environ 14 % depuis 2025.</p>
+  </div></details>
+  <div class="prose" style="margin-top:14px">
+    <p><span class="part-t">Analyse de documents (6 points)</span></p>
+    <p class="hint" style="color:var(--muted)">Pas de graphique fourni : je n'ai pas de série vérifiée du taux de change euro-dollar ou des taux directeurs de la BCE à te tracer. Prends le graphique de l'évolution des taux directeurs de la BCE et de l'inflation dans la zone euro (site de la BCE ou de la Banque de France).</p>
+    <p>À l'aide du graphique, décrivez l'évolution des taux directeurs de la BCE et de l'inflation depuis 2021. Comment expliquez-vous les décisions de la banque centrale ? Quels en ont été les effets ?</p>
+  </div>
+  <details class="fold"><summary>Éléments de corrigé · document</summary><div class="body prose">
+    <p>Définir taux directeurs et inflation (IPCH pour la zone euro). Tendance : inflation qui s'envole avec le choc énergétique, puis hausse rapide des taux à partir de 2022, puis reflux de l'inflation et baisse des taux. Analyse : inflation surtout par les coûts au départ, risque de boucle prix-salaires, mandat de stabilité des prix ; délai d'action d'un à deux ans ; coût de la hausse (crédit immobilier, investissement, charge de la dette). Dilemme actuel : inflation contenue mais activité faible, le risque de stagflation de l'annexe 9.</p>
+  </div></details>
+  <div class="prose" style="margin-top:14px">
+    <p><span class="part-t">Étude d'article (8 points)</span></p>
+    <p class="hint" style="color:var(--muted)">Ton annexe 9 (politique monétaire face à l'inflation) fournit l'article : relis-le avant de répondre.</p>
+    <p>1. Qu'est-ce que la politique monétaire ? Quels sont ses enjeux pour les ménages, les entreprises et l'État ?</p>
+    <p>2. Pourquoi une banque centrale ne doit-elle fixer ses taux ni trop hauts ni trop bas ? Expliquez les notions de surchauffe et de stagflation.</p>
+    <p>3. En quoi le taux de change de l'euro complique-t-il, ou facilite-t-il, la tâche de la BCE ?</p>
+  </div>
+  <details class="fold"><summary>Éléments de corrigé · article</summary><div class="body prose">
+    <p><b>Q1.</b> Définition de l'annexe ; enjeux : pouvoir d'achat (ménages), FBCF et embauches (entreprises, par la VAN), coût de la dette (État, OAT et spread). <b>Q2.</b> Trop bas : l'inflation repart ; trop hauts : ralentissement accentué, voire récession. Surchauffe : demande supérieure aux capacités, on monte les taux. Stagflation : les deux objectifs se contredisent. Maintenir un taux reste une décision d'attente. <b>Q3.</b> Euro fort : inflation importée en baisse, ce qui aide la BCE, mais exportations pénalisées et risque de déflation ; la BCE ne pilote pas le change mais doit en tenir compte, et un taux unique pour 21 pays aux situations différentes ajoute une difficulté.</p>
+  </div></details>
+  <label class="seen"><input type="checkbox"> Sujet fait</label>
+</article>
+
 <!-- BANQUE -->
 <article class="concept ds" data-id="ds5">
   <h3><span class="n">Banque</span>Questions de cours supplémentaires</h3>
@@ -1979,9 +2160,13 @@ dissuasion si : coût attendu > gain annuel × durée de l'entente</div>
     <p>8. Quelles sont les différentes structures de marché ? Comment le nombre de vendeurs et d'acheteurs modifie-t-il la formation des prix ?</p>
     <p>9. Croissance et écologie sont-elles compatibles ? Présentez les quatre grandes approches et l'hypothèse sur laquelle elles s'opposent.</p>
     <p>10. Qu'a révélé la crise de 1929 sur le fonctionnement des économies de marché, et quelle réponse Keynes a-t-il proposée ?</p>
+    <p>11. À quoi sert la Bourse ? Comment est organisé le marché secondaire en France, et pourquoi une petite valeur est-elle plus risquée qu'une grande ?</p>
+    <p>12. Qu'est-ce que le marché monétaire ? Qui y emprunte, qui y prête, et quels titres y trouve-t-on ?</p>
+    <p>13. Qu'est-ce que la stagflation ? Pourquoi place-t-elle la banque centrale face à un dilemme ?</p>
+    <p>14. La finance peut-elle servir la protection de l'environnement ? Appuyez-vous sur l'exemple des obligations à impact.</p>
   </div>
   <details class="fold"><summary>Où trouver la réponse dans ton cours</summary><div class="body prose">
-    <p>1 : blocs 5 et 6 · 2 : blocs 14 et 15 · 3 : bloc 11, le revenu et les prix (pouvoir d'achat) · 4 : blocs 8, 9 et 15 · 5 : blocs 16 et 18, annexe 4 · 6 : bloc 19 · 7 : bloc 22 · 8 : bloc 20 · 9 : annexe 3 · 10 : blocs 4 à 6.</p>
+    <p>1 : blocs 5 et 6 · 2 : blocs 14 et 15 · 3 : bloc 11, le revenu et les prix (pouvoir d'achat) · 4 : blocs 8, 9 et 15 · 5 : blocs 16 et 18, annexe 4 · 6 : bloc 19 · 7 : bloc 22 · 8 : bloc 20 · 9 : annexe 3 · 10 : blocs 4 à 6 · 11 : bloc 25 · 12 : blocs 24 et 25 · 13 : annexe 9, bloc 23 · 14 : annexe 10, annexe 3.</p>
   </div></details>
   <label class="seen"><input type="checkbox"> Banque travaillée</label>
 </article>
@@ -2959,7 +3144,12 @@ const FORM = [
   ["g = (PIB N+1 − PIB N) / PIB N","Taux de croissance."],
   ["PIB × (1 + g)^n ;  doublement ≈ 70 / g(%)","Croissance composée."],
   ["récession : g < 0 (conjoncture : 2 trimestres de baisse)","Taux qui baisse mais reste positif = ralentissement, pas récession."],
-  ["commentaire : 1) définir  2) tendance  3) analyse","Méthode du cours."]]}
+  ["commentaire : 1) définir  2) tendance  3) analyse","Méthode du cours."]]},
+ {g:"Bourse et change", r:[
+  ["plus-value = prix de vente − prix d'achat","Moins-value si négative."],
+  ["capitalisation = nombre d'actions × cours","Euronext A > 1 Md€ ; B entre 150 M€ et 1 Md€ ; C < 150 M€."],
+  ["prix en dollars = prix en euros × (dollars pour 1 €)","Euro qui monte : exportations plus chères, importations moins chères."],
+  ["taux trop bas → inflation ; taux trop hauts → ralentissement","Annexe 9."]]}
 ];
 
 FORM.push(
@@ -3059,7 +3249,16 @@ const CARDS = [
  ["g1","Croissance","Définition d'une récession ?","Un taux de croissance du PIB négatif (en conjoncture : deux trimestres consécutifs)."],
  ["g2","Croissance","La croissance passe de 1,8 % à 1,2 % : le PIB baisse-t-il ?","Non, il augmente moins vite."],
  ["g3","Croissance","Temps de doublement du PIB à 2 % par an ?","Environ 35 ans (70 / 2)."],
- ["g4","Croissance","Méthode du commentaire de graphique ?","1) définir les concepts et le contexte, 2) dégager la tendance, 3) analyser."]
+ ["g4","Croissance","Méthode du commentaire de graphique ?","1) définir les concepts et le contexte, 2) dégager la tendance, 3) analyser."],
+ ["b1","Bourse","Différence entre action et obligation ?","Action : titre de propriété (vote, dividende variable). Obligation : titre de créance (coupon, remboursement à l'échéance)."],
+ ["b2","Bourse","SICAV et FCP ?","Produits collectifs : SICAV, société dont on devient actionnaire ; FCP, copropriété de titres dont on détient des parts."],
+ ["b3","Bourse","Les trois compartiments d'Euronext ?","A : plus de 1 Md€ (blue chips) ; B : 150 M€ à 1 Md€ ; C : moins de 150 M€. Au moins 25 % des actions au public."],
+ ["b4","Bourse","Quel TCN émet chaque acteur ?","Entreprise : billet de trésorerie ; banque : certificat de dépôt ; État : bon du Trésor."],
+ ["x1","Change","Effets d'une appréciation de l'euro ?","Importations moins chères (inflation importée en baisse), exportations plus chères (compétitivité-prix en baisse)."],
+ ["x2","Change","Déterminants du taux de change ?","Balance des paiements, taux d'intérêt, inflation, anticipations."],
+ ["x3","Politique monétaire","Qu'est-ce que la stagflation ?","Ralentissement de la croissance conjugué à une poussée inflationniste."],
+ ["x4","Politique monétaire","Qu'est-ce que la surchauffe ?","Demande qui croît plus vite que la capacité de production : inflation durable ; la BC monte ses taux."],
+ ["x5","Bourse","Comment fonctionne le rhino bond ?","Obligation de la Banque mondiale sans coupon pour l'investisseur : le coupon finance deux réserves ; prime à l'échéance si les rhinocéros noirs sont plus nombreux."]
 ];
 CARDS.push(
  ["m1","Ménages","Quels sont les revenus primaires des ménages ?","Revenus du travail (salaires, honoraires des indépendants) et revenus du patrimoine (loyers, dividendes, intérêts, rentes)."],
@@ -3276,4 +3475,18 @@ let rT=null; window.addEventListener("resize",function(){ clearTimeout(rT); rT=s
 if (window.matchMedia) window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change",drawAll);
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawAll);
 })();
-</script></body></html>
+</script><script>
+{
+const $i=id=>document.getElementById(id);
+const cap=$i("bxCap");
+if(cap){const f=()=>{const v=+cap.value;const m=Math.round(Math.pow(10,1+v*3.5/100));const t=m>=1000?(m/1000).toLocaleString("fr-FR",{maximumFractionDigits:1})+" Md€":m+" M€";$i("bxCapV").textContent=t;
+let c;if(m>1000)c=["Euronext, compartiment A","Blue chip : grande valeur, très échangée, réputée plus sûre."];else if(m>=150)c=["Euronext, compartiment B","Valeur moyenne."];else c=["Euronext, compartiment C","Petite valeur : plus risquée, ses titres s'échangent moins. Une jeune PME pourrait aussi choisir Alternext (règles plus souples)."];
+$i("bxOut").innerHTML="<h5>"+c[0]+"</h5><p>"+c[1]+"</p><p>Condition commune à A, B et C : au moins 25 % des actions ouvertes au public.</p>";};cap.addEventListener("input",f);f();}
+const fx=$i("fxR");
+if(fx){const f=()=>{const d=+fx.value,r=1.03*(1+d/100);$i("fxV").textContent=(d>0?"+":"")+d+" %";$i("fxRate").textContent=r.toFixed(2).replace(".",",")+" $";
+$i("fxOil").textContent=(70/r).toFixed(1).replace(".",",")+" €";$i("fxMac").textContent=Math.round(100000*r).toLocaleString("fr-FR")+" $";
+$i("fxVerdict").innerHTML="<span>"+(d>0?"<span class=\"verdict-ok\">Euro plus fort</span> : l'énergie importée coûte moins cher (inflation importée en baisse), mais la machine française coûte plus cher aux clients américains (compétitivité-prix en baisse).":d<0?"<span class=\"verdict-no\">Euro plus faible</span> : les exportations deviennent moins chères pour les étrangers, mais l'énergie importée renchérit et pousse l'inflation.":"Situation de départ.")+"</span>";};
+fx.addEventListener("input",f);document.querySelectorAll("[data-fx]").forEach(b=>b.addEventListener("click",()=>{fx.value=b.dataset.fx;f();}));f();}
+}
+</script>
+</body></html>
