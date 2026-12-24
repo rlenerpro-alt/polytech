@@ -1,9 +1,9 @@
 // Service worker : l'appli s'ouvre même hors ligne.
-const VERSION = "phot3a-v17";
+const VERSION = "phot3a-v18";
 const CORE = ["./", "index.html", "supabase.js", "manifest.webmanifest", "icon-192.png", "icon-512.png",
   "optique-ondulatoire.html", "optique-geometrique.html", "optique-matricielle.html",
-  "systemes-numeriques.html", "series-de-fourier.html", "economie.html"];
-
+  "systemes-numeriques.html", "series-de-fourier.html", "economie.html", "droit.html"];
+ 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
 });
@@ -21,3 +21,4 @@ self.addEventListener("fetch", (e) => {
   }
   e.respondWith(caches.match(e.request).then((hit) => hit || fetch(e.request).then((r) => { if (r.ok) { const c = r.clone(); caches.open(VERSION).then((ca) => ca.put(e.request, c)); } return r; })));
 });
+ 
